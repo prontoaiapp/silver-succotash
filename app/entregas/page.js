@@ -1,5 +1,5 @@
-import VerticalPage from '../../components/VerticalPage';
-
-export const metadata = { title: 'Entregas', description: 'Entregas locais para pessoas e comércios com acompanhamento pelo ProntoAí.' };
-
-export default function Page(){return <VerticalPage eyebrow="ProntoAí Entregas" title="Entregas sob demanda, do seu jeito." description="Conecte pessoas e comércios a entregadores da região para coletas e entregas com mais previsibilidade, acompanhamento e praticidade." bullets={[["Para pessoas","Solicite uma entrega pontual com retirada e destino definidos."],["Para comércios","Organize entregas sob demanda sem depender de estrutura própria."],["Acompanhamento","Veja o andamento da solicitação e acompanhe cada etapa da entrega."]]}/>}
+import {Hero,Steps,Cards} from '../../components/Portal';
+import {modules,business,companySignup} from '../../lib/portal';
+const m=modules.find(m=>m.slug==='entregas');
+export const metadata={title:m.name,description:m.description,alternates:{canonical:'/entregas'},openGraph:{images:[m.image]}};
+export default function Page(){return <><Hero eyebrow={'ProntoAí '+m.name} title={m.title} description={m.description} image={m.image} href={m.slug==='empresas'?companySignup:'/comecar'} cta={m.slug==='empresas'?'Cadastre sua empresa':'Baixe o app'}/><Steps steps={m.steps}/>{m.slug==='empresas'&&<section className="p-wrap p-section"><h2>OPS Operation</h2><Cards items={business.map(b=>({...b,href:'/empresas/'+b.slug}))}/></section>}</>}

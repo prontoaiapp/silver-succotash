@@ -1,0 +1,8 @@
+import Link from 'next/link';
+import Image from 'next/image';
+import {routes} from '../lib/portal';
+export function Hero({title,description,image,eyebrow='ProntoAí',href='/comecar',cta='Comece agora'}:{title:string;description:string;image:string;eyebrow?:string;href?:string;cta?:string}){
+return <section className="p-hero"><div className="p-photo"><Image src={image} alt="" fill priority sizes="(max-width: 760px) 100vw, 50vw"/></div><div className="p-hero-copy"><span className="p-kicker">{eyebrow}</span><h1>{title}</h1><p>{description}</p><Link className="p-button" href={href}>{cta} →</Link></div></section>}
+export function Cards({items}:{items:{name:string;description:string;href:string;image?:string}[]}){return <div className="p-cards">{items.map(i=><article key={i.href}>{i.image&&<div className="p-card-photo"><Image src={i.image} alt="" fill sizes="(max-width:760px) 100vw, 25vw"/></div>}<div><h3>{i.name}</h3><p>{i.description}</p><Link href={i.href}>Conheça {i.name} →</Link></div></article>)}</div>}
+export function Footer(){return <footer className="p-footer"><div className="p-wrap"><h2>ProntoAí</h2><p>Conexão que resolve.</p><nav aria-label="Rodapé">{routes.map(r=><Link href={r.href} key={r.href}>{r.name}</Link>)}<a href="mailto:suporte@prontoaiapp.com.br">Fale conosco</a></nav><small>© {new Date().getFullYear()} ProntoAí.</small></div></footer>}
+export function Steps({steps}:{steps:string[]}){return <section className="p-wrap p-section"><h2>Como funciona</h2><ol className="p-steps">{steps.map((s,i)=><li key={s}><strong>{String(i+1).padStart(2,'0')}</strong>{s}</li>)}</ol></section>}

@@ -1,0 +1,1 @@
+import type {MetadataRoute} from 'next';import {routes,site} from '../lib/portal';export default function sitemap():MetadataRoute.Sitemap{return routes.filter(r=>r.href!='/legal').map(r=>({url:site+r.href}))}
