@@ -1,0 +1,1 @@
+import {Signup} from '../../components/V4Pages';export const metadata={title:'Baixe o app'};export default function Page(){return <Signup onlyApps/>}

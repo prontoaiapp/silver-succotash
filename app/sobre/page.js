@@ -1,0 +1,1 @@
+import {InfoPage} from '../../components/V4Pages';import {info} from '../../lib/v4';const path='/sobre';export const metadata={title:info[path][0],description:info[path][1],alternates:{canonical:path}};export default function Page(){return <InfoPage path={path}/>}

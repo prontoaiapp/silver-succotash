@@ -1,1 +1,1 @@
-import type {MetadataRoute} from 'next';import {routes,site} from '../lib/portal';export default function sitemap():MetadataRoute.Sitemap{return routes.filter(r=>r.href!='/legal').map(r=>({url:site+r.href}))}
+import type {MetadataRoute} from 'next';import {searchEntries} from '../lib/v4';export default function sitemap():MetadataRoute.Sitemap{return Array.from(new Set(searchEntries.map(([,h])=>h))).filter(h=>!h.startsWith('/legal/')).map(h=>({url:'https://www.prontoaiapp.com.br'+h}))}

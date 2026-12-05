@@ -1,0 +1,1 @@
+import {OpsSignup} from '../../components/V4Pages';export const metadata={title:'Cadastro OPS Operation'};export default OpsSignup;
