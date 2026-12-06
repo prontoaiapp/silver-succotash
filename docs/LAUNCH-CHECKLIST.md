@@ -1,0 +1,7 @@
+# Checklist de lançamento
+- Compilar e executar typecheck; executar scripts/check-portal.mjs contra a implantação. Conferir navegação real em Safari iOS e desktop, menu, busca, foco, links e responsividade.
+- Confirmar links oficiais dos quatro aplicativos nas variáveis NEXT_PUBLIC_CLIENTE_IOS_URL, NEXT_PUBLIC_CLIENTE_ANDROID_URL, NEXT_PUBLIC_PROFISSIONAL_IOS_URL, NEXT_PUBLIC_PROFISSIONAL_ANDROID_URL.
+- Confirmar formulário empresarial e destino de dados com teste autorizado e confirmação de recebimento; definir NEXT_PUBLIC_OPS_SIGNUP_URL em endereço HTTPS independente do site antigo. O formulário anterior usa no-cors, portanto não confirma recebimento. Não enviar dados fictícios. Não ativar indexação enquanto o destino não estiver validado.
+- Publicar textos aprovados pelo jurídico e conferir versões e aceite nos apps. Revisar licenças e fotografias. Favicon P é provisório.
+- Validar e preservar DNS, especialmente MX/TXT e demais subdomínios, antes de apontar domínio para Vercel. Manter main e GitHub Pages como rollback. Configurar domínio no Vercel e conferir TLS e redirecionamento apex/www.
+- Após aprovação, definir NEXT_PUBLIC_SITE_INDEXABLE=true somente no projeto destinado ao domínio oficial; validar robots, sitemap, canonical e cabeçalhos. Revisar isolamento noindex dos previews, e política de indexação dos documentos individuais (atualmente noindex). Submeter sitemap no Search Console. Não há garantia de posição ou prazo de indexação.

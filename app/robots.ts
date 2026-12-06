@@ -1,1 +1,1 @@
-import type {MetadataRoute} from 'next';export default function robots():MetadataRoute.Robots{return {rules:{userAgent:'*',disallow:'/'}}}
+import type {MetadataRoute} from 'next';import {indexEnabled,officialOrigin} from '../lib/launch';export default function robots():MetadataRoute.Robots{return indexEnabled?{rules:{userAgent:'*',allow:'/'},sitemap:officialOrigin+'/sitemap.xml'}:{rules:{userAgent:'*',disallow:'/'}}}
