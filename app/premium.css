@@ -34,3 +34,13 @@ main{max-width:1440px;padding:30px clamp(24px,4vw,64px) 96px}
 .floating-toggle:active{transform:scale(.9)}
 @media(max-width:760px){.header-wordmark{font-size:29px;letter-spacing:-1.6px}}
 @media(prefers-reduced-motion:reduce){.start-cta,.start-arrow,.floating-link,.floating-link svg,.floating-toggle,.menu-cta{transition:none!important;transform:none!important}}
+
+/* Rodapé: símbolo original preservado por recorte de apresentação; marca tipográfica e slogan. */
+.footer-identity .footer-brand{display:inline-flex;align-items:center;gap:5px;padding:0;margin:0 0 12px;max-width:100%;letter-spacing:normal}
+.footer-pin{display:block;position:relative;flex:0 0 52px;width:52px;height:66px;overflow:hidden}
+.footer-identity .footer-pin img{position:absolute;display:block;left:-3px;top:0;width:auto;max-width:none;height:66px}
+.footer-brand-copy{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-width:0}
+.footer-brand .header-wordmark{font-size:clamp(27px,2.5vw,36px);letter-spacing:-1.8px}
+.footer-brand .wordmark-ai{color:#527900}
+.footer-tagline{color:#30332f;font-size:12px;font-weight:650;line-height:1.25;letter-spacing:0;white-space:nowrap}
+@media(max-width:760px){.footer-pin{flex-basis:47px;width:47px;height:60px}.footer-identity .footer-pin img{height:60px}.footer-brand .header-wordmark{font-size:30px}}
