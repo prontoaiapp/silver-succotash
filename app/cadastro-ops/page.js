@@ -1,1 +1,1 @@
-import {OpsSignup} from '../../components/V4Pages';export const metadata={title:'Cadastro OPS Operation'};export default OpsSignup;
+import BusinessSignup from '../../components/BusinessSignup';export const metadata={title:'Cadastro OPS Operation',description:'Pré-cadastro empresarial do ProntoAí',alternates:{canonical:'/cadastro-ops'}};export default function Page(){return <BusinessSignup/>}
