@@ -145,3 +145,8 @@ footer a:active .footer-link-text{background-size:100% 1.5px}
 
 /* Fotografia responsiva: preserva a geometria aprovada do banner. */
 .hero-photo picture{position:absolute;inset:0;display:block}.hero-photo .home-hero-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+
+/* Home desktop: focalização do entregador e da rua; mobile e outros módulos intactos. */
+@media(min-width:761px){
+  main > .route-motion > .homehero .hero-photo .home-hero-image{object-position:27% center}
+}
