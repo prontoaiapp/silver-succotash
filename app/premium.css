@@ -149,6 +149,8 @@ footer a:active .footer-link-text{background-size:100% 1.5px}
 /* Home desktop: altura útil da janela e foco na cliente com celular. */
 @media(min-width:761px){
   main > .route-motion > .homehero{min-height:calc(100vh - 72px);min-height:calc(100svh - 72px)}
-  main > .route-motion > .homehero .hero-photo .home-hero-image{object-position:20% center}
+  main > .route-motion > .homehero .hero-photo{background:#dce0d6}
+  main > .route-motion > .homehero .hero-photo picture::before{content:"";position:absolute;inset:-24px;background:url('/fotografias/home-hero-desktop.webp?v=ea8b769') center / cover no-repeat;filter:blur(22px) brightness(.88);transform:scale(1.06)}
+  main > .route-motion > .homehero .hero-photo .home-hero-image{object-fit:contain;object-position:center}
   main > .route-motion > .homehero .hero-photo .photo-caption{left:auto;right:14px}
 }
