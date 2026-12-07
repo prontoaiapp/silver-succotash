@@ -152,3 +152,6 @@ footer a:active .footer-link-text{background-size:100% 1.5px}
   main > .route-motion > .homehero .hero-photo .home-hero-image{object-fit:cover;object-position:center}
   main > .route-motion > .homehero .hero-photo .photo-caption{left:auto;right:14px}
 }
+
+/* Selos provisórios das lojas — sem destino até confirmação dos links oficiais. */
+.footer-store-badges{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin-top:10px}.footer-store-badges button{display:block;padding:0;background:none;border:0;border-radius:7px;max-width:100%;transition:transform .2s ease,opacity .2s ease}.footer-store-badges img{display:block;width:150px;max-width:100%;height:auto}.footer-store-badges button:hover{transform:translateY(-2px);opacity:.9}.footer-store-badges button:focus-visible{outline:2px solid #171917;outline-offset:4px}.footer-store-badges button:active{transform:scale(.97)}@media(prefers-reduced-motion:reduce){.footer-store-badges button{transition:none;transform:none!important}}
