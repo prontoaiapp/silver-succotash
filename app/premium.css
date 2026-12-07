@@ -109,7 +109,7 @@ footer a:active .footer-link-text{background-size:100% 1.5px}
 /* Desktop: banner panorâmico de borda a borda, texto à esquerda e foto à direita.
    A composição mobile permanece inalterada. O restante das páginas mantém a largura existente. */
 @media(min-width:761px){
-  main > .homehero, .module-page > .homehero{
+  main > .route-motion > .homehero, .module-page > .homehero{
     width:100vw; max-width:none;
     margin-inline:calc(50% - 50vw);
     grid-template-columns:minmax(0,1fr) minmax(0,1fr);
@@ -117,28 +117,28 @@ footer a:active .footer-link-text{background-size:100% 1.5px}
     border-radius:0;
     overflow:hidden;
   }
-  main > .homehero{margin-top:-30px}
-  main > .homehero .hero-copy,.module-page > .homehero .hero-copy{
+  main > .route-motion > .homehero{margin-top:-30px}
+  main > .route-motion > .homehero .hero-copy,.module-page > .homehero .hero-copy{
     grid-column:1;grid-row:1;
     padding:clamp(32px,5.5vw,100px);
     align-self:center;min-width:0;
   }
-  main > .homehero .hero-photo,.module-page > .homehero .hero-photo{
+  main > .route-motion > .homehero .hero-photo,.module-page > .homehero .hero-photo{
     grid-column:2;grid-row:1;
     border-radius:clamp(65px,9vw,145px) 0 0 clamp(65px,9vw,145px);
     min-height:100%;height:100%;align-self:stretch;
     overflow:hidden;
   }
-  main > .homehero .hero-copy h1,.module-page > .homehero .hero-copy h1{
+  main > .route-motion > .homehero .hero-copy h1,.module-page > .homehero .hero-copy h1{
     font-size:clamp(38px,4.4vw,76px);line-height:1.06;letter-spacing:-.045em;
   }
-  main > .homehero .hero-copy p,.module-page > .homehero .hero-copy p{
+  main > .route-motion > .homehero .hero-copy p,.module-page > .homehero .hero-copy p{
     max-width:560px;font-size:clamp(17px,1.4vw,22px);
   }
-  main > .homehero .portal-photo-image,.module-page > .homehero .portal-photo-image{object-fit:cover;object-position:center}
+  main > .route-motion > .homehero .portal-photo-image,.module-page > .homehero .portal-photo-image{object-fit:cover;object-position:center}
 }
 @media(min-width:761px) and (max-height:570px){
-  main > .homehero,.module-page > .homehero{min-height:440px}
+  main > .route-motion > .homehero,.module-page > .homehero{min-height:440px}
 }
 
-@supports (width: 100cqw){@media(min-width:761px){body{container-type:inline-size}main > .homehero,.module-page > .homehero{width:100cqw;margin-inline:calc(50% - 50cqw)}}}
+@supports (width: 100cqw){@media(min-width:761px){body{container-type:inline-size}main > .route-motion > .homehero,.module-page > .homehero{width:100cqw;margin-inline:calc(50% - 50cqw)}}}
