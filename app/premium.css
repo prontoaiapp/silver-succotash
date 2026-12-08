@@ -197,3 +197,7 @@ footer a:active .footer-link-text{background-size:100% 1.5px}
 @keyframes searchSheetIn{from{transform:translate3d(-100%,0,0)}to{transform:translate3d(0,0,0)}}
 @keyframes searchSheetOut{from{transform:translate3d(0,0,0)}to{transform:translate3d(-100%,0,0)}}
 @media(prefers-reduced-motion:reduce){.premium-overlay.search-sheet[open],.premium-overlay.search-sheet.closing{animation:none!important}}
+
+/* Verde institucional aprovado: somente hero da Home e rodapé. */
+:root{--brand-green:#B6F000}
+main > .route-motion > .homehero,footer{background:var(--brand-green)}
