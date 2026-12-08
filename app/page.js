@@ -1,1 +1,1 @@
-import {Home} from '../components/V4Pages';export default Home;
+import {Home} from '../components/V4Pages';export const metadata={alternates:{canonical:'/'}};export default Home;
