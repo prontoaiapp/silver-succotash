@@ -1,1 +1,4 @@
-import InstitutionalPage from '../../components/InstitutionalPage';import {institutional} from '../../lib/institutional';const m=institutional['profissionais'];export const metadata={title:"Profissionais — serviços, entregas e fretes",description:"Conheça o ProntoAí Profissional e as oportunidades para prestadores independentes, entregadores e transportadores.",alternates:{canonical:'/profissionais'},openGraph:{title:"Profissionais — serviços, entregas e fretes | ProntoAí",description:"Conheça o ProntoAí Profissional e as oportunidades para prestadores independentes, entregadores e transportadores.",url:'/profissionais',siteName:'ProntoAí',locale:'pt_BR',type:'website',images:[{url:'/fotografias/home-hero-desktop.webp',width:1600,height:1600}]}};export default function Page(){return <InstitutionalPage slug="profissionais"/>}
+import InstitutionalPage from '../../components/InstitutionalPage';
+import {regionalMetadata} from '../../lib/seo-regional';
+export const metadata=regionalMetadata('profissionais');
+export default function Page(){return <InstitutionalPage slug="profissionais"/>}

@@ -1,1 +1,4 @@
-import ModulePage from '../../components/ModulePage';import {moduleContent} from '../../lib/modules';const m=moduleContent['empresas'];export const metadata={title:"Empresas — soluções OPS Operation",description:"Conheça as soluções empresariais do ProntoAí para gestão de equipes, entregas sob demanda e comércio.",alternates:{canonical:'/empresas'},openGraph:{title:"Empresas — soluções OPS Operation | ProntoAí",description:"Conheça as soluções empresariais do ProntoAí para gestão de equipes, entregas sob demanda e comércio.",url:'/empresas',siteName:'ProntoAí',locale:'pt_BR',type:'website',images:[{url:'/fotografias/home-hero-desktop.webp',width:1600,height:1600}]}};export default function Page(){return <ModulePage slug="empresas"/>}
+import ModulePage from '../../components/ModulePage';
+import {regionalMetadata} from '../../lib/seo-regional';
+export const metadata=regionalMetadata('empresas');
+export default function Page(){return <ModulePage slug="empresas"/>}

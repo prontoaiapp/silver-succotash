@@ -9,15 +9,15 @@ export const moduleContent:Record<string,ModuleContent>={
     "features": [
       [
         "Manutenção e reparos",
-        "Elétrica, hidráulica e outras necessidades da casa."
+        "Eletricistas, encanadores e profissionais de manutenção residencial e comercial."
       ],
       [
         "Instalações e reformas",
-        "Encontre profissionais para diferentes tipos de projetos."
+        "Pintores, pedreiros, montadores de móveis e profissionais de instalações e reformas."
       ],
       [
         "Outros serviços",
-        "Consulte as categorias disponíveis no aplicativo."
+        "Conheça as categorias de limpeza, assistência técnica e outros serviços, conforme disponibilidade no aplicativo."
       ]
     ],
     "steps": [
@@ -71,7 +71,7 @@ export const moduleContent:Record<string,ModuleContent>={
     "name": "Entregas",
     "eyebrow": "ProntoAí Entregas",
     "title": "O que precisa chegar, mais perto do destino.",
-    "description": "Solicite entregas entre endereços e acompanhe o transporte de itens permitidos pelo aplicativo.",
+    "description": "Solicite entregas avulsas de documentos, encomendas e mercadorias com motoboys e entregadores, conforme disponibilidade e condições da modalidade.",
     "image": "Entregadores e entregas",
     "features": [
       [
@@ -112,7 +112,7 @@ export const moduleContent:Record<string,ModuleContent>={
       ],
       [
         "Para entregadores",
-        "Escolha oportunidades disponíveis conforme sua atividade e condições de atendimento."
+        "Conheça oportunidades como motoboy ou entregador de bicicleta, moto ou carro, conforme as modalidades disponíveis."
       ]
     ],
     "faq": [
@@ -138,20 +138,20 @@ export const moduleContent:Record<string,ModuleContent>={
     "name": "Fretes",
     "eyebrow": "ProntoAí Fretes",
     "title": "O transporte certo para cada necessidade.",
-    "description": "Encontre opções de transporte para cargas, volumes e pequenos fretes, de acordo com as modalidades disponíveis na sua região.",
+    "description": "Conheça opções de freteiros e transportadores para carretos, mudanças, móveis e cargas, conforme as modalidades disponíveis na sua região.",
     "image": "Transportadores e veículos de carga",
     "features": [
       [
         "Pequenos volumes",
-        "Consulte opções para cargas compatíveis com veículos menores."
+        "Pequenos fretes, carretos e transporte de mercadorias compatíveis com veículos menores."
       ],
       [
         "Utilitários e vans",
-        "Modalidades para volumes que exigem mais espaço, quando disponíveis."
+        "Transporte de móveis, eletrodomésticos e volumes maiores, quando disponível."
       ],
       [
         "Cargas maiores",
-        "Consulte veículos de carga e condições específicas no aplicativo."
+        "Consulte caminhões, veículos especializados e condições específicas no aplicativo."
       ]
     ],
     "steps": [
@@ -210,15 +210,15 @@ export const moduleContent:Record<string,ModuleContent>={
     "features": [
       [
         "Gestão de serviços e equipes",
-        "Organize solicitações e direcione atendimentos a colaboradores."
+        "Organize equipes de manutenção, instalações, assistência técnica e prestação de serviços."
       ],
       [
         "Entregas sob demanda",
-        "Solicite entregas para sua empresa independentemente de vendas na plataforma."
+        "Solicite entregas para restaurantes, mercados, farmácias, lojas e outros comércios, conforme as condições aplicáveis, sem depender de vendas na plataforma."
       ],
       [
         "Comércio e vendas com entrega",
-        "Apresente produtos e organize entregas de vendas realizadas pela plataforma."
+        "Conecte seu comércio local a clientes e organize pedidos e entregas, conforme os recursos habilitados."
       ]
     ],
     "steps": [

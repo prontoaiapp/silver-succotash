@@ -1,1 +1,4 @@
-import ModulePage from '../../components/ModulePage';import {moduleContent} from '../../lib/modules';const m=moduleContent['entregas'];export const metadata={title:"Entregas — transporte de itens e mercadorias",description:"Conheça as opções de entrega do ProntoAí para enviar itens entre endereços, conforme disponibilidade e condições da modalidade.",alternates:{canonical:'/entregas'},openGraph:{title:"Entregas — transporte de itens e mercadorias | ProntoAí",description:"Conheça as opções de entrega do ProntoAí para enviar itens entre endereços, conforme disponibilidade e condições da modalidade.",url:'/entregas',siteName:'ProntoAí',locale:'pt_BR',type:'website',images:[{url:'/fotografias/home-hero-desktop.webp',width:1600,height:1600}]}};export default function Page(){return <ModulePage slug="entregas"/>}
+import ModulePage from '../../components/ModulePage';
+import {regionalMetadata} from '../../lib/seo-regional';
+export const metadata=regionalMetadata('entregas');
+export default function Page(){return <ModulePage slug="entregas"/>}

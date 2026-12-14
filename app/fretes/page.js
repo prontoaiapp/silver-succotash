@@ -1,1 +1,4 @@
-import ModulePage from '../../components/ModulePage';import {moduleContent} from '../../lib/modules';const m=moduleContent['fretes'];export const metadata={title:"Fretes — transporte de cargas",description:"Conheça as modalidades de frete do ProntoAí para transporte de cargas e diferentes necessidades.",alternates:{canonical:'/fretes'},openGraph:{title:"Fretes — transporte de cargas | ProntoAí",description:"Conheça as modalidades de frete do ProntoAí para transporte de cargas e diferentes necessidades.",url:'/fretes',siteName:'ProntoAí',locale:'pt_BR',type:'website',images:[{url:'/fotografias/home-hero-desktop.webp',width:1600,height:1600}]}};export default function Page(){return <ModulePage slug="fretes"/>}
+import ModulePage from '../../components/ModulePage';
+import {regionalMetadata} from '../../lib/seo-regional';
+export const metadata=regionalMetadata('fretes');
+export default function Page(){return <ModulePage slug="fretes"/>}

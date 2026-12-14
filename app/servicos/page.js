@@ -1,1 +1,4 @@
-import ModulePage from '../../components/ModulePage';import {moduleContent} from '../../lib/modules';const m=moduleContent['servicos'];export const metadata={title:"Serviços — encontre profissionais",description:"Conheça o ProntoAí Serviços, plataforma que conecta clientes a profissionais independentes para necessidades do dia a dia.",alternates:{canonical:'/servicos'},openGraph:{title:"Serviços — encontre profissionais | ProntoAí",description:"Conheça o ProntoAí Serviços, plataforma que conecta clientes a profissionais independentes para necessidades do dia a dia.",url:'/servicos',siteName:'ProntoAí',locale:'pt_BR',type:'website',images:[{url:'/fotografias/home-hero-desktop.webp',width:1600,height:1600}]}};export default function Page(){return <ModulePage slug="servicos"/>}
+import ModulePage from '../../components/ModulePage';
+import {regionalMetadata} from '../../lib/seo-regional';
+export const metadata=regionalMetadata('servicos');
+export default function Page(){return <ModulePage slug="servicos"/>}

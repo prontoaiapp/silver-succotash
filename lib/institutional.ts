@@ -52,7 +52,7 @@ export const institutional:Record<string,InstitutionalContent>={
     "name": "Seja um profissional",
     "eyebrow": "ProntoAí Profissional",
     "title": "Seu trabalho. Suas oportunidades.",
-    "description": "Um aplicativo para profissionais independentes que atuam em serviços, entregas ou fretes. Conheça as possibilidades e escolha as solicitações compatíveis com sua atividade.",
+    "description": "Conheça oportunidades de trabalho e renda como eletricista, encanador, pintor, diarista, motoboy, entregador ou freteiro, conforme sua atividade e disponibilidade.",
     "sections": [
       [
         "Liberdade para trabalhar",
@@ -348,29 +348,29 @@ export const institutional:Record<string,InstitutionalContent>={
     "name": "Cidades",
     "eyebrow": "ProntoAí perto de você",
     "title": "Uma conexão construída região por região.",
-    "description": "Conheça as regiões previstas para o início da operação e consulte a disponibilidade efetiva de cada modalidade pelo aplicativo.",
+    "description": "O ProntoAí nasce no Litoral Sul de São Paulo, conectando clientes, profissionais independentes e empresas. Conheça nossas regiões de atuação planejada e consulte a disponibilidade de cada modalidade pelo aplicativo.",
     "sections": [
       [
         "Peruíbe, SP",
-        "Região prevista para o lançamento inicial."
+        "Região inicial do ProntoAí, com foco em serviços, entregas, fretes e oportunidades profissionais."
       ],
       [
         "Itanhaém, SP",
-        "Região prevista para o lançamento inicial."
+        "Região inicial para conexão entre clientes, prestadores de serviços, entregadores, transportadores e comércio local."
       ],
       [
         "Itariri, SP",
-        "Região prevista para o lançamento inicial."
+        "Município integrante do planejamento regional de serviços, entregas e fretes do ProntoAí."
       ],
       [
         "Expansão regional",
-        "Novas cidades serão divulgadas pelos canais oficiais conforme a evolução da operação."
+        "Expansão planejada para o Litoral Sul, Vale do Ribeira e outras regiões do estado de São Paulo, conforme a evolução da operação."
       ]
     ],
     "faq": [
       [
         "Todas as modalidades já estão disponíveis nessas cidades?",
-        "A lista indica regiões previstas para lançamento, não uma confirmação de disponibilidade em tempo real. Consulte o aplicativo."
+        "A lista apresenta a região de atuação planejada, não uma confirmação de disponibilidade em tempo real. Consulte o aplicativo."
       ],
       [
         "Como acompanho a chegada a outras cidades?",
