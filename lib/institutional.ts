@@ -348,7 +348,7 @@ export const institutional:Record<string,InstitutionalContent>={
     "name": "Cidades",
     "eyebrow": "ProntoAí perto de você",
     "title": "Uma conexão construída região por região.",
-    "description": "O ProntoAí nasce no Litoral Sul de São Paulo, conectando clientes, profissionais independentes e empresas. Conheça nossas regiões de atuação planejada e consulte a disponibilidade de cada modalidade pelo aplicativo.",
+    "description": "O ProntoAí nasce no Litoral Sul de São Paulo, com início de suas operações planejado para Peruíbe, Itanhaém e Itariri e perspectiva de expansão nacional. Consulte a disponibilidade de cada modalidade pelo aplicativo.",
     "sections": [
       [
         "Peruíbe, SP",
@@ -364,7 +364,7 @@ export const institutional:Record<string,InstitutionalContent>={
       ],
       [
         "Expansão regional",
-        "Expansão planejada para o Litoral Sul, Vale do Ribeira e outras regiões do estado de São Paulo, conforme a evolução da operação."
+        "A expansão nacional será gradual, passando pelo Litoral Sul, Vale do Ribeira e outras regiões de São Paulo, conforme a evolução da operação."
       ]
     ],
     "faq": [

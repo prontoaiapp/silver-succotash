@@ -2,7 +2,7 @@ export const regionalCities = ['Peruíbe', 'Itanhaém', 'Itariri'] as const;
 export const regionalSeo = {
   "home": [
     "ProntoAí App | Serviços, entregas, fretes e empresas",
-    "ProntoAí App conecta clientes, prestadores de serviços, entregadores, freteiros e empresas, com foco em Peruíbe, Itanhaém e Itariri."
+    "ProntoAí App conecta clientes, prestadores de serviços, entregadores, freteiros e empresas em uma única plataforma, com perspectiva de expansão nacional."
   ],
   "servicos": [
     "Serviços — eletricistas, encanadores e profissionais",
@@ -26,7 +26,7 @@ export const regionalSeo = {
   ],
   "cidades": [
     "Cidades — Peruíbe, Itanhaém e Itariri",
-    "Conheça a região inicial do ProntoAí no Litoral Sul de São Paulo e o planejamento de expansão de serviços, entregas e fretes."
+    "Conheça as cidades iniciais do ProntoAí: Peruíbe, Itanhaém e Itariri, no Litoral Sul de São Paulo, e a perspectiva de expansão nacional."
   ]
 } as const;
 export function regionalMetadata(slug: Exclude<keyof typeof regionalSeo,'home'>) {
