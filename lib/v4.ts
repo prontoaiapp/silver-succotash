@@ -1,10 +1,98 @@
 export type LegalDocument = readonly [slug: string, title: string];
 export type LegalCategory = readonly [group: string, items: readonly LegalDocument[]];
 export const docs: readonly LegalCategory[] = [
-['ProntoAí — Geral',[['termos-gerais-de-uso','Termos Gerais de Uso'],['politica-de-privacidade','Política de Privacidade'],['politica-de-cookies','Política de Cookies'],['politica-de-bloqueios-para-parceiros','Política de Bloqueios para Parceiros'],['politica-de-qualidade','Política de Qualidade'],['codigo-de-conduta-e-seguranca','Código de Conduta e Segurança'],['politica-de-avaliacoes','Política de Avaliações']]],
-['ProntoAí Serviços',[['termos-de-uso-clientes','Termos de Uso — Clientes'],['termos-de-uso-profissionais','Termos de Uso — Profissionais'],['condicoes-de-garantia-operacional','Condições de Garantia Operacional'],['politica-de-cancelamento-e-reembolso-servicos','Política de Cancelamento e Reembolso']]],
-['ProntoAí Entregas e Fretes',[['termos-de-uso-solicitantes','Termos de Uso — Solicitantes'],['termos-de-uso-transportadores','Termos de Uso — Transportadores'],['politica-de-transporte-e-mercadorias','Política de Transporte e Mercadorias'],['politica-de-cancelamento-e-reembolso-transporte','Política de Cancelamento e Reembolso']]],
-['ProntoAí Empresas',[['termos-de-uso-empresas-e-comercios','Termos de Uso — Empresas e Comércios'],['politica-de-produtos-restritos','Política de Produtos Restritos'],['condicoes-comerciais-e-assinaturas','Condições Comerciais e Assinaturas']]]
+  [
+    "ProntoAí — Geral",
+    [
+      [
+        "termos-gerais-de-uso",
+        "Termos Gerais de Uso"
+      ],
+      [
+        "politica-de-privacidade",
+        "Política de Privacidade"
+      ],
+      [
+        "politica-de-cookies",
+        "Política de Cookies"
+      ],
+      [
+        "codigo-de-conduta-e-seguranca",
+        "Código de Conduta da Comunidade"
+      ],
+      [
+        "politica-de-seguranca-e-prevencao-a-fraudes",
+        "Política de Segurança, Prevenção a Fraudes e Ocorrências"
+      ],
+      [
+        "politica-de-pagamentos-e-repasses",
+        "Política de Pagamentos, Retenção e Repasses"
+      ],
+      [
+        "cancelamentos-e-reembolsos",
+        "Política de Cancelamentos e Reembolsos"
+      ],
+      [
+        "direitos-de-privacidade",
+        "Central de Direitos de Privacidade"
+      ]
+    ]
+  ],
+  [
+    "ProntoAí Serviços",
+    [
+      [
+        "termos-de-uso-clientes",
+        "Condições de Uso para Clientes"
+      ],
+      [
+        "termos-de-uso-profissionais",
+        "Condições de Uso para Profissionais Parceiros"
+      ],
+      [
+        "politica-de-servicos",
+        "Política de Serviços Profissionais"
+      ],
+      [
+        "condicoes-de-garantia-operacional",
+        "Política de Garantia Operacional de 48 Horas"
+      ]
+    ]
+  ],
+  [
+    "ProntoAí Entregas e Fretes",
+    [
+      [
+        "politica-de-entregas",
+        "Política de Entregas"
+      ],
+      [
+        "politica-de-fretes",
+        "Política de Fretes"
+      ],
+      [
+        "politica-de-transporte-e-mercadorias",
+        "Política de Itens Proibidos e Condições de Transporte"
+      ]
+    ]
+  ],
+  [
+    "ProntoAí Empresas",
+    [
+      [
+        "termos-de-uso-empresas-e-comercios",
+        "Condições da Parceria Empresarial Operation B2B"
+      ],
+      [
+        "condicoes-de-uso-colaboradores",
+        "Condições de Uso dos Colaboradores Vinculados"
+      ],
+      [
+        "politica-de-produtos-restritos",
+        "Política de Produtos Proibidos e Restritos para Comercialização"
+      ]
+    ]
+  ]
 ];
 export const groups:Record<string,[string,string][]> = {'Profissionais':[['Como ser profissional','/profissionais'],['Requisitos','/requisitos'],['Ganhos e repasses','/repasses'],['Pagamentos','/pagamentos'],['Segurança','/seguranca'],['Cidades','/cidades']], 'Clientes':[['Serviços','/servicos'],['Entregas','/entregas'],['Fretes','/fretes'],['ProntoAí Negocia','/negocia']], 'Entregas':[['Como funciona','/entregas'],['Entregas sob demanda','/empresas/entregas-sob-demanda'],['Seja entregador','/profissionais']], 'Fretes':[['Como funciona','/fretes'],['Seja transportador','/profissionais']], 'Empresas':[['Soluções empresariais','/empresas'],['Operation — Gestão de equipes','/empresas/gestao-de-equipes'],['Entregas sob demanda','/empresas/entregas-sob-demanda'],['Comércio e vendas','/empresas/comercio-e-vendas']], 'Conteúdo':[['Quem somos','/sobre'],['Cidades','/cidades'],['Documentos jurídicos','/legal']], 'Ajuda':[['Central de Ajuda','/ajuda'],['Segurança e confiança','/seguranca'],['Pagamentos','/pagamentos']]};
 export const info:Record<string,[string,string]> = {'/servicos':['Serviços','Encontre profissionais para serviços e necessidades do dia a dia.'],'/entregas':['Entregas','Solicite o transporte de mercadorias entre endereços.'],'/fretes':['Fretes','Conheça as modalidades de transporte de cargas.'],'/empresas':['Conheça as soluções','Soluções para gestão de equipes, entregas e comércio.'],'/empresas/operation':['OPS Operation','Soluções para gestão de equipes, entregas e comércio.'],'/empresas/gestao-de-equipes':['Gestão de equipes','Organização de solicitações e equipes empresariais.'],'/empresas/entregas-sob-demanda':['Entregas sob demanda','Soluções de entrega para empresas e comércios.'],'/empresas/comercio-e-vendas':['Comércio e vendas','Conexão entre estabelecimentos comerciais e clientes.'],'/profissionais':['Seja um profissional','Conheça as oportunidades de prestação de serviços, entregas e fretes.'],'/requisitos':['Requisitos','Consulte as condições de cadastro e habilitação aplicáveis à sua atividade.'],'/repasses':['Ganhos e repasses','Informações sobre pagamentos e repasses serão disponibilizadas conforme as condições contratuais aprovadas.'],'/negocia':['ProntoAí Negocia','Conheça as possibilidades de negociação nas modalidades elegíveis.'],'/ajuda':['Central de Ajuda','Entre em contato pelo e-mail suporte@prontoaiapp.com.br.'],'/seguranca':['Segurança','Conheça orientações de segurança e os canais de atendimento.'],'/cidades':['Cidades','A disponibilidade das modalidades será informada pelos canais oficiais.'],'/sobre':['Quem somos','Conheça o ecossistema ProntoAí.'],'/pagamentos':['Pagamentos','Conheça as condições de pagamento.']};
