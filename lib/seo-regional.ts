@@ -18,7 +18,7 @@ export const regionalSeo = {
   ],
   "empresas": [
     "Empresas — gestão de equipes e entregas sob demanda",
-    "Conheça as soluções OPS Operation para equipes, comércio e entregas sob demanda, com foco em Peruíbe, Itanhaém e Itariri."
+    "Conheça as soluções Operation OPs para equipes, comércio e entregas sob demanda, com foco em Peruíbe, Itanhaém e Itariri."
   ],
   "profissionais": [
     "Profissionais — oportunidades em serviços, entregas e fretes",

@@ -1,1 +1,1 @@
-import BusinessSignup from '../../components/BusinessSignup';export const metadata={title:'Cadastro OPS Operation',description:'Pré-cadastro empresarial do ProntoAí',alternates:{canonical:'/cadastro-ops'}};export default function Page(){return <BusinessSignup/>}
+import BusinessSignup from '../../components/BusinessSignup';export const metadata={title:'Cadastro Operation OPs',description:'Pré-cadastro empresarial do ProntoAí',alternates:{canonical:'/cadastro-ops'}};export default function Page(){return <BusinessSignup/>}

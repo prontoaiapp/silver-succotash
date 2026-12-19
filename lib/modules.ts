@@ -130,7 +130,7 @@ export const moduleContent:Record<string,ModuleContent>={
       ],
       [
         "Tenho um comércio. Existe uma solução empresarial?",
-        "Sim. Conheça a área de entregas sob demanda do OPS Operation."
+        "Sim. Conheça a área de entregas sob demanda do Operation OPs."
       ]
     ]
   },
@@ -205,7 +205,7 @@ export const moduleContent:Record<string,ModuleContent>={
     "name": "Empresas",
     "eyebrow": "ProntoAí Empresas",
     "title": "Sua empresa conectada a novas possibilidades.",
-    "description": "Conheça o OPS Operation, a solução empresarial do ProntoAí para gestão de serviços e equipes, entregas sob demanda e comércio com entrega.",
+    "description": "Conheça o Operation OPs, a solução empresarial do ProntoAí para gestão de serviços e equipes, entregas sob demanda e comércio com entrega.",
     "image": "Empresas e comércio local",
     "features": [
       [
@@ -265,8 +265,8 @@ export const moduleContent:Record<string,ModuleContent>={
     ]
   },
   "operation": {
-    "name": "OPS Operation",
-    "eyebrow": "ProntoAí Empresas • OPS Operation",
+    "name": "Operation OPs",
+    "eyebrow": "ProntoAí Empresas • Operation OPs",
     "title": "Uma central para organizar sua operação.",
     "description": "Conecte a rotina empresarial a uma estrutura de gestão de solicitações, equipes, entregas e vendas, conforme a solução contratada.",
     "image": "Central de operações empresariais",
@@ -315,7 +315,7 @@ export const moduleContent:Record<string,ModuleContent>={
     "faq": [
       [
         "O OPS é um aplicativo separado?",
-        "O OPS Operation é uma solução empresarial com painel web. Os colaboradores podem utilizar o aplicativo Profissional conforme o fluxo habilitado."
+        "O Operation OPs é uma solução empresarial com painel web. Os colaboradores podem utilizar o aplicativo Profissional conforme o fluxo habilitado."
       ],
       [
         "Como começo?",
@@ -329,7 +329,7 @@ export const moduleContent:Record<string,ModuleContent>={
   },
   "gestao-de-equipes": {
     "name": "Gestão de serviços e equipes",
-    "eyebrow": "OPS Operation",
+    "eyebrow": "Operation OPs",
     "title": "Organize suas equipes. Acompanhe cada atendimento.",
     "description": "Uma solução para empresas prestadoras de serviços que precisam receber solicitações, distribuir atendimentos e acompanhar a execução.",
     "image": "Equipes de serviços",
@@ -392,7 +392,7 @@ export const moduleContent:Record<string,ModuleContent>={
   },
   "entregas-sob-demanda": {
     "name": "Entregas sob demanda",
-    "eyebrow": "OPS Operation",
+    "eyebrow": "Operation OPs",
     "title": "Entregas para sua empresa, quando precisar.",
     "description": "Solicite entregas para o seu negócio sem precisar realizar uma venda dentro do ProntoAí.",
     "image": "Entregas empresariais",
@@ -455,7 +455,7 @@ export const moduleContent:Record<string,ModuleContent>={
   },
   "comercio-e-vendas": {
     "name": "Comércio e vendas com entrega",
-    "eyebrow": "OPS Operation",
+    "eyebrow": "Operation OPs",
     "title": "Seu comércio mais perto de quem compra.",
     "description": "Uma solução para apresentar produtos, receber pedidos e organizar entregas de vendas realizadas pelo ProntoAí.",
     "image": "Comércio e vendas",

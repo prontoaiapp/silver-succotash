@@ -12,7 +12,7 @@ export const institutional:Record<string,InstitutionalContent>={
       ],
       [
         "Um ecossistema de soluções",
-        "Serviços, Entregas e Fretes conectam clientes e profissionais. O OPS Operation reúne soluções empresariais para equipes, entregas sob demanda e comércio com entrega."
+        "Serviços, Entregas e Fretes conectam clientes e profissionais. O Operation OPs reúne soluções empresariais para equipes, entregas sob demanda e comércio com entrega."
       ],
       [
         "O papel do ProntoAí",
@@ -404,7 +404,7 @@ export const institutional:Record<string,InstitutionalContent>={
       ],
       [
         "Empresas",
-        "Informações sobre cadastro empresarial e soluções OPS Operation."
+        "Informações sobre cadastro empresarial e soluções Operation OPs."
       ],
       [
         "Atendimento",
@@ -435,7 +435,7 @@ export const institutional:Record<string,InstitutionalContent>={
         "/repasses"
       ],
       [
-        "OPS Operation",
+        "Operation OPs",
         "/empresas/operation"
       ],
       [
