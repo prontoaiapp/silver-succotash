@@ -3,9 +3,9 @@ import type {ReactNode} from 'react';
 import {displayDate, type PublishedVersion} from '../lib/legal-registry';
 
 function InlineText({text}:{text:string}) {
-  const parts=text.split(/(\[[^\]]+\]\(\/legal(?:\/[^)]+)?\)|\*\*[^*]+\*\*)/g);
+  const parts=text.split(/(\[[^\]]+\]\((?:\/legal(?:\/[^)]+)?|\/padroes-de-transporte)\)|\*\*[^*]+\*\*)/g);
   return <>{parts.map((part,i)=>{
-    const link=part.match(/^\[([^\]]+)\]\((\/legal(?:\/[^)]+)?)\)$/);
+    const link=part.match(/^\[([^\]]+)\]\(((?:\/legal(?:\/[^)]+)?|\/padroes-de-transporte))\)$/);
     if(link)return <Link key={i} href={link[2]}>{link[1]}</Link>;
     if(part.startsWith('**')&&part.endsWith('**'))return <strong key={i}>{part.slice(2,-2)}</strong>;
     return <span key={i}>{part}</span>;
