@@ -5,6 +5,215 @@ export type PublishedVersion={version:string;effectiveDate:string;publishedDate:
 const releases:Record<string,PublishedVersion[]>={
   "termos-gerais-de-uso": [
     {
+      "version": "3.2",
+      "effectiveDate": "2026-12-19",
+      "publishedDate": "2026-12-19",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Estes Termos formam contrato de adesão entre o usuário e o ProntoAí. As regras específicas apresentadas antes de cada contratação, inclusive preço, deslocamento, cancelamento e prazo, integram estes Termos."
+          ]
+        },
+        {
+          "heading": "1. Identificação e aceite",
+          "paragraphs": [
+            "Estes Termos regulam o acesso e o uso da plataforma ProntoAí, disponibilizada por PRONTOAÍ SOLUÇÕES TECNOLÓGICAS LTDA., inscrita no CNPJ sob nº 66.534.635/0001-87, com sede em Rua Maria Ferreira de Araújo, nº 150, Vila Romar, Peruíbe/SP, CEP 11771-328, doravante “ProntoAí” ou “Plataforma”.",
+            "O cadastro e o uso da Plataforma dependem da concordância livre, informada e inequívoca com estes Termos e as condições específicas aplicáveis ao perfil, disponibilizadas previamente, e da ciência da Política de Privacidade. Consentimentos relativos a dados pessoais, quando necessários, serão solicitados separadamente. O ProntoAí manterá registro da versão aceita, data, hora e identificadores técnicos aplicáveis. Cada contratação dependerá de confirmação dos elementos essenciais da transação. Os documentos complementares da Central Jurídica integram estes Termos na medida em que sejam aplicáveis e disponibilizados antes do aceite, sem afastar direitos legais.",
+            "A Plataforma é destinada exclusivamente a pessoas com 18 anos ou mais e a representantes de pessoas jurídicas com poderes para vinculá-las. Quem utilizar conta empresarial declara possuir autorização suficiente."
+          ]
+        },
+        {
+          "heading": "2. Definições",
+          "paragraphs": [
+            "| Termo | Significado |",
+            "| --- | --- |",
+            "| Cliente | Pessoa que solicita e contrata serviço, entrega, frete ou mudança. |",
+            "| Profissional | Prestador independente que oferece e executa serviços profissionais. |",
+            "| Transportador | Entregador ou motorista independente responsável por entrega, frete ou mudança. |",
+            "| Empresa usuária do Operation OPs | Empresa que utiliza entrega sob demanda, venda com entrega ou gestão de equipes (Operation OPs). |",
+            "| Comércio parceiro | Estabelecimento que solicita entregas sob demanda ou vende produtos por descrição, com entrega própria ou intermediada. |",
+            "| Parceiro | Profissional, transportador, empresa ou comércio cadastrado, conforme o contexto. |",
+            "| Solicitação | Pedido criado pelo Cliente com descrição, local, preço de referência ou calculado e demais condições. |",
+            "| Taxa de deslocamento | Valor calculado por quilômetro e informado antes da contratação. |",
+            "| Garantia operacional | Retenção de 48 horas completas em Serviços pagos eletronicamente, contadas do registro da conclusão; não constitui seguro. |",
+            "| Preço de referência | Valor indicativo exibido pela Plataforma para cada categoria, utilizado como ponto de partida da negociação, sem vincular o Parceiro. |",
+            "| Multiplicador de demanda | Fator aplicado ao preço de referência em períodos de alta demanda, calculado por critérios objetivos e informado ao Cliente antes da contratação. |",
+            "| Comanda | Registro, durante o atendimento, de serviços adicionais propostos pelo Profissional, sujeitos à aprovação individual do Cliente na Plataforma. |",
+            "| Colaborador vinculado | Pessoa vinculada à empresa no Operation OPs, com permissões e solicitações administradas pela empresa. |"
+          ]
+        },
+        {
+          "heading": "3. O que é o ProntoAí e qual é o seu papel",
+          "paragraphs": [
+            "O ProntoAí fornece infraestrutura tecnológica para aproximar Clientes e Parceiros independentes, organizar solicitações, permitir propostas e contrapropostas, registrar o aceite, viabilizar geolocalização, acompanhar a execução, processar pagamentos por instituição parceira, registrar evidências, avaliações, cancelamentos e contestações.",
+            "O ProntoAí não executa diretamente os serviços, entregas, fretes ou mudanças, não fornece mão de obra própria, não controla a jornada, método de execução ou exclusividade dos Parceiros independentes e não garante demanda mínima, renda ou volume de solicitações. Cada Parceiro decide quando estar disponível e se aceita a solicitação; poderá negociar o preço nas modalidades habilitadas. Na Gestão de Equipes, a empresa contratante administra e distribui atividades aos seus colaboradores e responde pelas obrigações decorrentes dessa relação, sem prejuízo da legislação aplicável.",
+            "A recusa ou a ausência de resposta a uma solicitação não gera penalidade, rebaixamento ou bloqueio. Indicadores como taxa de aceite e tempo de resposta têm finalidade exclusivamente informativa e operacional e não são utilizados como critério de punição, ressalvadas as medidas da cláusula 14 por fraude, risco ou conduta proibida.",
+            "A independência do Parceiro não afasta direitos obrigatórios do Cliente nem responsabilidades que a lei atribua ao ProntoAí em razão de atos próprios. Nenhuma cláusula destes Termos deve ser interpretada como renúncia antecipada a direito indisponível."
+          ]
+        },
+        {
+          "heading": "4. Cadastro, verificação e segurança da conta",
+          "paragraphs": [
+            "O usuário deve fornecer informações verdadeiras, completas e atualizadas, manter a confidencialidade de suas credenciais e comunicar imediatamente uso indevido. É proibido compartilhar, vender, alugar ou criar contas falsas, duplicadas ou em nome de terceiros sem autorização.",
+            "- Profissionais: documento de identificação, fotografia atual, comprovante de residência e, quando disponível, certificado profissionalizante.",
+            "- Transportadores: documento de identificação, CNH válida e documento do veículo compatível com a atividade.",
+            "- Empresas usuárias do Operation OPs: CNPJ, identificação do representante e documentação dos colaboradores vinculados.",
+            "- Comércios que usam somente entrega sob demanda poderão ter procedimento simplificado; o ProntoAí poderá solicitar informações adicionais para prevenção a fraude e cumprimento legal.",
+            "Parceiros deverão informar no cadastro seu enquadramento (pessoa física, microempreendedor individual ou pessoa jurídica) e manter atualizados os dados necessários à emissão de documento fiscal e ao recebimento dos valores pelo processador de pagamentos.",
+            "O cadastro estará sujeito à validação e aprovação automatizadas pela Plataforma, em até 24 horas, desde que as informações e os documentos fornecidos estejam completos e regulares. Poderão ser solicitadas informações complementares; a aprovação não constitui garantia de idoneidade, qualificação, licença vigente ou resultado. Não há reconhecimento facial biométrico atualmente. Certificados poderão gerar selo informativo de qualificação.",
+            "Para categorias que envolvam acesso a residências, guarda de bens ou contato direto com o Cliente, o ProntoAí poderá consultar antecedentes e fontes legítimas para avaliar segurança e integridade. A existência de registro não implica recusa automática: a análise deverá considerar pertinência com a atividade, natureza e gravidade, contexto, tempo transcorrido, riscos e informações adicionais, sem discriminação ilícita. O interessado poderá pedir revisão de decisão que produza efeito relevante."
+          ]
+        },
+        {
+          "heading": "5. Solicitação, preço e formação do contrato",
+          "paragraphs": [
+            "- O Cliente descreve a necessidade, informa local, condições e demais dados solicitados. Serviços podem ser imediatos, agendados ou emergenciais, conforme disponibilidade.",
+            "- Nos módulos Serviços e Fretes, a Plataforma apresenta preço de referência e permite negociação livre entre Cliente e Parceiro, por propostas e contrapropostas, sem limite percentual de variação.",
+            "- No módulo Entregas, o preço é calculado pela Plataforma. Na ausência de aceite, o Cliente poderá aumentar a oferta progressivamente em incrementos de 10%, mediante confirmação.",
+            "- Nas modalidades empresariais de entrega sob demanda e venda com entrega, o preço do transporte intermediado é calculado pela Plataforma. O preço do produto é negociado entre Cliente e comércio.",
+            "- Antes da confirmação, serão exibidos o preço final, o deslocamento quando discriminado, o multiplicador de demanda quando aplicável, demais cobranças e condições de cancelamento.",
+            "- O contrato entre Cliente e Parceiro se forma com a confirmação final das condições essenciais e o aceite da solicitação, observado o fluxo de pagamento aplicável. O pagamento eletrônico depende de autorização ou confirmação pelo processador; o pagamento em dinheiro, quando habilitado, será realizado diretamente ao Parceiro.",
+            "Em períodos de demanda elevada, a Plataforma poderá aplicar multiplicador ao preço de referência ou calculado, considerando fatores de oferta e procura, categoria, região e horário, sem uso de perfil individual do Cliente. O valor será informado antes da confirmação e não alterado unilateralmente após a contratação; acima do limite indicativo aplicável, dependerá de confirmação específica. O Cliente poderá recusar o valor e cancelar sem custo antes da contratação. A Plataforma poderá suspender o multiplicador em situações de calamidade ou emergência pública.",
+            "Nos Serviços e Fretes, o Parceiro verifica a descrição e apresenta proposta própria ou aceita o valor de referência. Alterações de escopo, materiais, serviços adicionais registrados na Comanda ou condições exigem novo aceite claro do Cliente na Plataforma. Cobranças não informadas previamente são proibidas.",
+            "ProntoAí Empresas (Operation OPs): a entrega sob demanda permite solicitar entregadores sem venda na Plataforma; a venda com entrega permite solicitar produto por descrição, sem catálogo, receber proposta do comércio, confirmar e pagar a compra, com entrega própria ou intermediada; a gestão de equipes permite à empresa vincular colaboradores, aceitar solicitações simultâneas, distribuí-las e acompanhar sua execução. Não se garante prioridade, volume de demandas ou disponibilidade. A empresa responde pelo produto, informações, estoque, preço, documentação fiscal e gestão dos colaboradores, observadas as responsabilidades legais de cada envolvido."
+          ]
+        },
+        {
+          "heading": "6. Pagamentos, comissões e documentos fiscais",
+          "paragraphs": [
+            "Os pagamentos eletrônicos são processados pelo Asaas. Os valores ficam sujeitos à retenção operacional e às condições de liberação, conciliação e estorno aplicáveis ao meio de pagamento. O ProntoAí organiza os repasses semanais aos Parceiros de todos os módulos, conforme calendário informado no aplicativo, descontadas as comissões, tarifas e pendências expressamente previstas. A liberação do valor para compor o saldo elegível não equivale à transferência bancária imediata. O ProntoAí não oferece conta ou carteira digital nem atua como instituição financeira. O processamento e a movimentação financeira observam o arranjo contratado com o Asaas e a legislação.",
+            "O ProntoAí poderá cobrar comissões e tarifas previamente informadas. Na Gestão de Equipes, aplica-se mensalidade conforme o plano contratado, sem comissão adicional sobre os serviços executados pela equipe. Na entrega sob demanda e na venda com entrega, não há mensalidade específica da modalidade; poderão incidir taxas de transação e comissão pela entrega intermediada. Não há comissão sobre o produto vendido; quando o comércio utiliza entregador próprio, não incide comissão de entrega ProntoAí. Antecipações e repasses adicionais, quando disponíveis, poderão ser solicitados mediante tarifa informada previamente; mudanças nas condições de repasse serão comunicadas antes da vigência.",
+            "Quando disponível, o pagamento em dinheiro é efetuado diretamente ao Profissional. Após a conclusão, será disponibilizado QR Code Pix para quitar a comissão devida ao ProntoAí em até 24 horas. Decorrido o prazo sem quitação, novas solicitações em dinheiro ficam indisponíveis, permanecendo disponíveis as de Pix e cartão. O Profissional autoriza o desconto da pendência comprovada dos créditos elegíveis antes do repasse semanal, limitado ao valor devido e registrado no extrato. A regularização restabelece a modalidade em dinheiro, ressalvadas outras restrições legítimas.",
+            "O Parceiro é responsável por tributos, licenças, registros e emissão do documento fiscal ou recibo relativo ao serviço executado, conforme a legislação. O ProntoAí emitirá os documentos fiscais referentes às suas próprias comissões, mensalidades e receitas, quando exigíveis. O Parceiro compromete-se a emitir o documento fiscal no valor integral da operação e autoriza o ProntoAí a prestar às administrações tributárias as informações sobre operações realizadas por seu intermédio, na forma da legislação. Quando admitido pela legislação e mediante anuência do Parceiro, o ProntoAí poderá emitir o documento fiscal em nome dele."
+          ]
+        },
+        {
+          "heading": "7. Garantia operacional de 48 horas para serviços profissionais",
+          "paragraphs": [
+            "A Garantia Operacional ProntoAí aplica-se aos Serviços pagos eletronicamente pela Plataforma. A retenção dura 48 horas completas a partir do registro da conclusão do serviço, inclusive se o Cliente confirmar ou avaliar positivamente antes desse prazo. Na ausência de contestação, o valor torna-se elegível para o próximo repasse semanal, podendo o Profissional solicitar antecipação tarifada quando disponível. O prazo de garantia não é prazo de transferência bancária.",
+            "Se houver reclamação dentro das 48 horas, o valor controvertido permanece retido até análise. O ProntoAí poderá solicitar fotografias, comprovantes e manifestações das partes. Confirmada falha de execução, poderá acionar o Profissional original para correção sem custo adicional, respeitada a escolha do consumidor entre as soluções legalmente cabíveis. Se houver recusa ou impossibilidade, poderá encaminhar novo profissional ou viabilizar restituição total ou parcial conforme análise. O novo atendimento poderá considerar o valor original e a taxa de deslocamento, com avaliação e formalização de eventual alteração pela Comanda. A correção de falha não poderá gerar cobrança adicional indevida ao Cliente. A parte interessada poderá pedir revisão pelo suporte.",
+            "A Garantia Operacional não constitui seguro, não oferece cobertura securitária e não substitui garantias legais ou contratuais. Reclamações formuladas após 48 horas poderão ser analisadas conforme os direitos legais, inclusive vício oculto e fraude. Nos pagamentos em dinheiro diretamente ao Profissional, não existe retenção financeira nem mecanismo direto de estorno do valor recebido por ele na Plataforma. O ProntoAí poderá mediar conflitos, solicitar correção ou restituição e adotar medidas administrativas cabíveis, preservadas as responsabilidades legais de todos os envolvidos. Recomenda-se Pix ou cartão pela Plataforma para acesso ao mecanismo adicional de proteção financeira."
+          ]
+        },
+        {
+          "heading": "8. Cancelamento, ausência e não comparecimento",
+          "paragraphs": [
+            "- Sem aceite por profissional, ou antes da contratação confirmada: cancelamento gratuito.",
+            "- Até quatro minutos após a contratação confirmada, sem início de deslocamento: gratuito. Após quatro minutos, antes do deslocamento, somente poderá incidir taxa se houver mobilização efetivamente comprovada: Serviços, 30% da taxa de deslocamento; Entregas, 15% do preço do transporte; Fretes, 5% do preço do transporte. Sem mobilização comprovada, não haverá cobrança.",
+            "- Após deslocamento efetivamente iniciado, antes da execução ou coleta: Serviços, 100% da taxa de deslocamento previamente discriminada; Entregas e Fretes, 15% do preço do transporte. A etapa efetiva da solicitação prevalece sobre o tempo transcorrido, quando a cobrança for legalmente cabível.",
+            "- Se o Profissional não comparecer ou cancelar injustificadamente, se houver falha da Plataforma, cobrança indevida ou duplicada, ausência de aceite ou hipótese legal de cancelamento sem ônus, não se aplica taxa ao Cliente. Poderá solicitar novo atendimento ou restituição devida, integral quando cabível.",
+            "- Na ausência do Cliente no local do atendimento ou coleta, após chegada registrada, tentativa de contato e tolerância de 15 minutos em Serviços e 10 minutos em Entregas ou Fretes, poderá ser cobrada a taxa de deslocamento integral nos Serviços ou 30% do preço do transporte em Entregas e Fretes; o restante será restituído quando cabível.",
+            "- Cancelamento após coleta ou durante transporte: Entregas e Fretes, 50% do preço do transporte, sujeito à proporcionalidade e à solução segura da carga. Durante execução de Serviços: valor proporcional ao trabalho efetivamente prestado e despesas autorizadas. Cancelamentos por risco, item proibido, condição insegura ou assédio serão analisados conforme responsabilidade e legislação.",
+            "As taxas por etapa não são cumulativas e não incidem sobre o valor da mercadoria. Poderão compensar mobilização, deslocamento e tempo comprovados, de forma proporcional e previamente informada. Nos pagamentos via Pix ou cartão, as tarifas efetivamente cobradas e não restituídas pelo processador poderão integrar o cálculo do reembolso somente quando legalmente permitido e previamente informado. Antes do cancelamento, o Cliente terá acesso às cobranças aplicáveis e ao saldo a restituir. Não haverá desconto quando a lei garantir restituição integral, inclusive direito de arrependimento quando aplicável. O estorno será solicitado ao processador, e o prazo de crédito dependerá do meio de pagamento e da instituição. As condições específicas constam da Política de Cancelamentos e Reembolsos.",
+            "Se o Parceiro desistir antes ou durante o deslocamento, o ProntoAí poderá reencaminhar a solicitação com prioridade, sem nova cobrança ao Cliente por desistência injustificada. Durante execução ou após coleta, o suporte coordena as alternativas de continuidade, devolução ou transferência autorizada; se inviável, haverá restituição total ou parcial conforme execução e direitos legais."
+          ]
+        },
+        {
+          "heading": "9. Regras de serviços profissionais",
+          "paragraphs": [
+            "- O Cliente deve descrever corretamente o serviço, informar endereço completo, inclusive número, fornecer acesso seguro ao local, indicar se possui material ou precisa de orientação e informar riscos relevantes. A Plataforma poderá solicitar fotografias e demais informações necessárias ao orçamento.",
+            "- O Profissional deve atuar com diligência, segurança, ferramentas adequadas e autorizações exigidas para a categoria.",
+            "- Materiais fornecidos pelo Cliente são de sua responsabilidade quanto à qualidade e adequação, ressalvado o dever de orientação do Profissional. O Profissional responde pelos materiais que fornecer e pelos danos decorrentes de instalação inadequada; o comércio vendedor responde pelo produto vendido nos termos da lei. Materiais ou serviços adicionais exigem orçamento e aprovação prévia pela Comanda, inclusive pagamento pela Plataforma quando aplicável.",
+            "- O Profissional responde pela execução, qualidade, danos causados por dolo ou culpa e obrigações fiscais e profissionais, sem prejuízo de responsabilidades legais de outros envolvidos.",
+            "- O Cliente deve inspecionar o resultado quando possível, confirmar a conclusão somente após a execução e preservar evidências de eventual problema."
+          ]
+        },
+        {
+          "heading": "10. Entregas, fretes e mudanças",
+          "paragraphs": [
+            "O Cliente declara conteúdo, quantidade, peso, dimensões, valor e cuidados necessários, escolhe veículo compatível e fornece endereços completos e contatos corretos. Recomenda-se valor de mercadoria de até R$ 500,00 em Entregas e R$ 1.000,00 em Fretes, independentemente do veículo. São recomendações de segurança, não limites de contratação ou indenização. A ausência de limite geral não autoriza excesso de peso, dimensão incompatível, infração de trânsito ou transporte sem licença. O Transportador pode recusar carga inadequada, perigosa, divergente ou incompatível com o veículo.",
+            "- São proibidos itens ilícitos, roubados, perigosos sem autorização, explosivos, armas ou munições sem autorização, drogas ilícitas, valores ou documentos cuja circulação seja proibida e qualquer item vedado por lei ou pelas regras exibidas na Plataforma.",
+            "- O Cliente deve utilizar embalagem compatível e informar fragilidade, perecibilidade e necessidade de acondicionamento especial.",
+            "O acondicionamento adequado, a declaração do peso bruto e dimensões, a escolha de veículo compatível e a segurança no carregamento e transporte são obrigatórios. As referências por veículo, exigências de embalagem, divisão de responsabilidades e procedimento de recusa estão descritos nas políticas de Entregas, Fretes e [Política de Itens Proibidos e Condições de Transporte](/legal/politica-de-transporte-e-mercadorias), com consulta rápida em [Padrões e Condições de Transporte](/padroes-de-transporte). A recusa deve ser justificada e eventuais cobranças seguem a Política de Cancelamentos e Reembolsos e a legislação aplicável.",
+            "- A Plataforma poderá exigir fotografias na coleta ou entrega, código de segurança ou outro meio de confirmação de recebimento, conforme a modalidade e o fluxo habilitado.",
+            "- Avaria aparente ou item divergente deve ser comunicado no ato do recebimento, com ressalva e evidências. Problemas que não pudessem ser identificados imediatamente poderão ser comunicados posteriormente conforme direitos legais aplicáveis.",
+            "- Extravio ou não entrega deve ser comunicado assim que constatado e, preferencialmente, em até 24 horas da previsão de entrega.",
+            "- A conclusão financeira de Entregas e Fretes ocorre após confirmação de recebimento, salvo contestação, fraude ou impedimento legal; o saldo elegível integra o repasse semanal, conforme cláusula 6.",
+            "A responsabilidade será apurada conforme a causa e as normas aplicáveis. O Cliente responde por informações inexatas, embalagem inadequada e endereço incorreto na medida de sua responsabilidade; o Transportador, pela guarda, transporte e entrega conforme as obrigações legais e contratuais; e o ProntoAí, pelas responsabilidades que a lei lhe atribuir. Roubo, acidente, força maior, avaria, extravio e fraude serão analisados individualmente. Não há seguro próprio de carga, acidente ou serviço disponibilizado pelo ProntoAí atualmente, sem afastar obrigações legais, inclusive seguros obrigatórios do transportador quando aplicáveis.",
+            "Na ausência do destinatário após a coleta, registre a chegada, tente contato e aguarde 10 minutos. Caso não seja possível entregar, a mercadoria não perecível deverá retornar ao remetente ou ser armazenada temporariamente mediante autorização; perecíveis deverão ser devolvidos quando viável ou descartados mediante autorização e registro, respeitadas as normas aplicáveis. Entrega em portaria ou a terceiro exige autorização e comprovação. Retorno ou deslocamento adicional necessário poderá ser cobrado do contratante quando cabível, previamente informado e sem dupla cobrança. Após coleta, cancelamento não extingue os deveres de guarda e destinação segura."
+          ]
+        },
+        {
+          "heading": "11. Geolocalização, comunicação e evidências",
+          "paragraphs": [
+            "A geolocalização será utilizada para estimar distância e preço, identificar Parceiros disponíveis, distribuir solicitações próximas, confirmar chegada, acompanhar deslocamento, coleta, execução e entrega, prevenir fraude e resolver disputas. O acompanhamento vinculado à solicitação termina com sua conclusão ou cancelamento. Não há rastreamento ativo de profissional indisponível. Registros necessários poderão ser conservados conforme a Política de Privacidade.",
+            "O destinatário poderá ser informado do status pelos canais operacionais disponibilizados, inclusive notificação no aplicativo quando cadastrado. Não há chat interno Cliente-Parceiro nem gravação de chamadas atualmente. O suporte recebe contestações e registros pertinentes por meio dos canais oficiais, e poderá enviar e-mails, notificações ou SMS conforme disponibilidade."
+          ]
+        },
+        {
+          "heading": "12. Avaliações e conteúdo do usuário",
+          "paragraphs": [
+            "Cliente e Parceiro poderão avaliar a experiência após conclusão. Avaliações de profissionais poderão ser exibidas publicamente na Plataforma; avaliações de Clientes terão finalidade interna e acesso conforme permissões. Devem retratar experiência real, sem discriminação, ameaça, fraude, informação pessoal desnecessária ou conteúdo ilícito. O usuário concede licença não exclusiva e gratuita para exibir e moderar conteúdo na Plataforma; uso institucional identificável depende de autorização específica, ressalvados dados anonimizados. Conteúdo inadequado poderá ser removido, com revisão pelo suporte. Fotografias de portfólio não devem conter dados de contato indevidos."
+          ]
+        },
+        {
+          "heading": "13. Condutas proibidas e prevenção a fraude",
+          "paragraphs": [
+            "- Usar conta falsa, documento adulterado, identidade alheia ou meio de pagamento não autorizado.",
+            "- Manipular localização, avaliações, propostas, cancelamentos, evidências ou mecanismos de distribuição.",
+            "- Solicitar ou transportar item proibido; praticar assédio, discriminação, violência, ameaça ou atividade ilícita.",
+            "- Tentar acessar sistemas, dados ou contas sem autorização, introduzir código malicioso ou explorar vulnerabilidade.",
+            "- Contornar cobranças da Plataforma ou deslocar artificialmente uma contratação iniciada nela para evitar comissão, durante a solicitação ativa ou conforme regra específica destacada.",
+            "- Copiar, vender, extrair em massa ou utilizar dados da Plataforma para finalidade incompatível."
+          ]
+        },
+        {
+          "heading": "14. Suspensão, bloqueio e encerramento",
+          "paragraphs": [
+            "O ProntoAí poderá advertir, limitar, suspender ou encerrar contas em caso de risco à segurança, fraude, infração legal ou contratual, documento inválido, reclamações graves ou repetidas, ordem de autoridade ou necessidade de proteção da comunidade. Medidas urgentes poderão ser adotadas antes da manifestação; quando cabível, o usuário será informado dos fundamentos gerais e poderá pedir revisão.",
+            "O usuário poderá solicitar o encerramento da conta e a exclusão de seus dados pelo aplicativo ou canal de privacidade. A solicitação de encerramento será processada em até 15 dias, preservadas obrigações pendentes, transações, registros legais e demais hipóteses de conservação autorizadas. Restrições de novas solicitações em dinheiro por comissão pendente seguem a cláusula 6, sem prejuízo do acesso às modalidades eletrônicas, ressalvadas outras medidas justificadas."
+          ]
+        },
+        {
+          "heading": "15. Disponibilidade, propriedade intelectual e terceiros",
+          "paragraphs": [
+            "O ProntoAí buscará disponibilidade e segurança razoáveis, mas poderá realizar manutenção e não garante operação ininterrupta ou ausência absoluta de falhas. Indisponibilidade não autoriza cobrança por serviço não prestado. Marcas, software, interfaces, bases, textos e demais ativos pertencem ao ProntoAí ou a licenciantes. É concedida licença pessoal, limitada, revogável e não transferível para uso regular da Plataforma.",
+            "Serviços de mapas, pagamentos, hospedagem, comunicação e outros recursos necessários poderão ser fornecidos por terceiros sujeitos a condições próprias. O ProntoAí selecionará fornecedores e celebrará instrumentos compatíveis com a legislação, preservadas as responsabilidades legais de cada envolvido."
+          ]
+        },
+        {
+          "heading": "16. Responsabilidades e limites legais",
+          "paragraphs": [
+            "Cada usuário responde por seus atos, informações, propostas, execução, veículos, equipamentos, tributos e danos que causar. O ProntoAí poderá cooperar na apuração e oferecer mecanismos de suporte, sem assumir automaticamente a obrigação principal do Parceiro.",
+            "O ProntoAí não responderá por dano decorrente de culpa exclusiva do usuário ou de terceiro, informação falsa, embalagem inadequada, item proibido, caso fortuito externo ou uso incompatível, quando comprovada a ruptura do nexo causal. Qualquer limitação será aplicada apenas na extensão permitida pela lei e não alcança dolo, culpa grave, violação de dados imputável, dever legal de indenizar ou direitos inderrogáveis do consumidor."
+          ]
+        },
+        {
+          "heading": "17. Atendimento, reclamações e cooperação",
+          "paragraphs": [
+            "Atendimento: aplicativo e suporte@prontoaiapp.com.br; site www.prontoaiapp.com.br. O usuário deve informar a identificação da solicitação e preservar evidências. O ProntoAí poderá compartilhar informações com autoridades, processadores e partes envolvidas quando necessário e permitido por lei. As demandas do consumidor serão respondidas em até 5 dias, observados prazos legais específicos."
+          ]
+        },
+        {
+          "heading": "18. Alterações destes Termos",
+          "paragraphs": [
+            "Alterações materiais serão comunicadas por notificação no aplicativo, e-mail ou outro canal adequado. Quando necessário, será solicitado novo aceite contratual. O texto vigente e a data de atualização ficarão disponíveis na Plataforma. Transações já formadas permanecem regidas pelas condições exibidas na contratação, salvo disposição legal ou alteração mais favorável."
+          ]
+        },
+        {
+          "heading": "19. Lei aplicável e solução de conflitos",
+          "paragraphs": [
+            "Aplicam-se as leis brasileiras. As partes buscarão solução pelos canais do ProntoAí e pelos meios públicos de defesa do consumidor. Fica assegurado ao consumidor ajuizar demanda em seu domicílio quando a lei assim permitir. Para relações sem natureza de consumo e quando válida a eleição, fica eleito o foro da Comarca de Peruíbe/SP, ressalvadas competências legais."
+          ]
+        },
+        {
+          "heading": "Referências legais e regulatórias",
+          "paragraphs": [
+            "- Lei nº 8.078/1990 - Código de Defesa do Consumidor.",
+            "- Lei nº 10.406/2002 - Código Civil.",
+            "- Lei nº 12.965/2014 - Marco Civil da Internet e Decreto nº 8.771/2016.",
+            "- Lei nº 13.709/2018 - Lei Geral de Proteção de Dados Pessoais (LGPD).",
+            "- Decreto nº 7.962/2013 - contratação no comércio eletrônico.",
+            "- Resolução CD/ANPD nº 15/2024 - comunicação de incidentes de segurança.",
+            "- Resolução CD/ANPD nº 18/2024 - atuação do encarregado pelo tratamento de dados pessoais.",
+            "- Resolução CD/ANPD nº 19/2024 - transferência internacional de dados pessoais.",
+            "- Guia Orientativo da ANPD sobre Legítimo Interesse (2024)."
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.1",
       "effectiveDate": "2026-12-19",
       "publishedDate": "2026-12-19",
@@ -1301,6 +1510,65 @@ const releases:Record<string,PublishedVersion[]>={
   ],
   "politica-de-entregas": [
     {
+      "version": "2.1",
+      "effectiveDate": "2026-12-19",
+      "publishedDate": "2026-12-19",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Estas condições complementam os [Termos Gerais de Uso](/legal/termos-gerais-de-uso) e a [Política de Privacidade](/legal/politica-de-privacidade), conforme a modalidade e o perfil. Os direitos legais prevalecem. Consulte a [Central Jurídica](/legal) para as demais condições aplicáveis."
+          ]
+        },
+        {
+          "heading": "Solicitação e preço",
+          "paragraphs": [
+            "Informe origem e destino completos, remetente, destinatário, contatos, conteúdo, valor, peso, dimensões e cuidados especiais. Escolha veículo compatível com o objeto. O preço é calculado pela Plataforma segundo o veículo e as condições da rota. Na ausência de aceite, o Cliente poderá aumentar progressivamente a oferta em incrementos de 10%, mediante confirmação. Adicionais disponíveis devem ser informados e aprovados.",
+            "Recomenda-se o valor de mercadoria de até R$ 500,00 por entrega, independentemente do veículo. Trata-se de orientação de segurança, não de limite obrigatório de contratação ou indenização. Mercadorias superiores exigem avaliação de risco e conformidade com as condições de transporte."
+          ]
+        },
+        {
+          "heading": "Peso, dimensões e escolha do veículo",
+          "paragraphs": [
+            "Os parâmetros abaixo são referências operacionais recomendadas, não garantia de capacidade nem limites legais universais. A contratação depende da categoria habilitada, do veículo, equipamento, capacidade de carga útil, dimensões internas, abertura, distribuição de peso e regras legais aplicáveis. Prevalece sempre a condição mais restritiva. Informe o peso bruto (incluindo embalagens), a quantidade e as dimensões externas de cada volume. Não exceda a capacidade efetiva; quando necessário, selecione outro veículo ou modalidade. Medidas em comprimento × largura × altura.",
+            "- Bicicleta — Até 3 kg — Conforme equipamento",
+            "- Motocicleta — Até 10 kg — 35 × 40 × 30 cm",
+            "- Carro hatch — Até 30 kg — Até 200 L",
+            "- Carro sedan — Até 30 kg — Até 375 L",
+            "Para cargas que não atendam às referências de Entregas, consulte modalidade ou veículo compatível, inclusive Fretes. Consulte [Padrões e Condições de Transporte](/padroes-de-transporte)."
+          ]
+        },
+        {
+          "heading": "Embalagem e aceitação da mercadoria",
+          "paragraphs": [
+            "O acondicionamento adequado é obrigatório. Não transporte carga solta, com risco de queda, vazamento, deslocamento ou que comprometa visibilidade, condução ou segurança. Utilize dispositivos de contenção e amarração apropriados, conforme a regulamentação aplicável; não use cordas como amarração de carga onde essa prática for vedada. O condutor verifica a fixação durante o percurso. Itens sujeitos a cuidados especiais só são admitidos quando legalmente permitidos e a modalidade estiver habilitada.",
+            "As exigências específicas de acondicionamento e os motivos de recusa constam na [Política de Itens Proibidos e Condições de Transporte](/legal/politica-de-transporte-e-mercadorias).",
+            "Antes de coletar, o profissional verifica externamente embalagem, condições aparentes, peso e dimensões informados e compatibilidade, sem abrir a embalagem sem motivo legítimo. Havendo risco ou divergência, registra o motivo e, quando possível, evidências fotográficas, comunica o suporte e recusa justificadamente a coleta. Não deve iniciar transporte inseguro. Após a coleta, mantenha a guarda e siga orientação de devolução ou destinação legal e autorizada, sem abandono.",
+            "Eventual taxa por irregularidade imputável ao contratante será analisada conforme a Política de Cancelamentos e Reembolsos, as condições informadas na contratação e os direitos legais; não há cobrança automática por toda recusa. A responsabilidade de cada participante será apurada conforme a causa, sem exclusão de direitos legais."
+          ]
+        },
+        {
+          "heading": "Coleta, guarda e entrega",
+          "paragraphs": [
+            "O remetente deve acondicionar o objeto corretamente e declarar conteúdo e condições. O entregador verifica compatibilidade aparente, conserva a mercadoria e registra as etapas. A Plataforma poderá exigir fotos, código de segurança ou outro comprovante. O código deve ser utilizado somente no recebimento efetivo; entrega a terceiros ou portaria exige autorização e registro. A embalagem não deve ser aberta sem motivo legítimo. Itens ilícitos, proibidos ou incompatíveis não podem ser transportados."
+          ]
+        },
+        {
+          "heading": "Ausência e ocorrências",
+          "paragraphs": [
+            "Na chegada ao destino, registre o evento, tente contato e aguarde 10 minutos. Não sendo possível entregar, priorize devolução ao remetente; não perecíveis podem ser guardados temporariamente mediante autorização e perecíveis devem ser devolvidos quando viável ou descartados mediante autorização, registro e observância da lei. Retorno e deslocamento adicionais necessários poderão ser cobrados quando cabíveis, previamente informados, sem duplicidade. Se houver cancelamento após coleta, a guarda e destinação segura continuam obrigatórias.",
+            "Extravio, avaria, fraude ou não entrega devem ser comunicados ao suporte com evidências disponíveis. Recomenda-se comunicar não entrega em até 24 horas da previsão, sem perda de direitos por reclamação posterior legalmente cabível. Não há seguro de carga próprio do ProntoAí. A apuração respeitará responsabilidades legais, inclusive os direitos de restituição e reparação, quando devidos. Aplicam-se as políticas de pagamentos e cancelamentos."
+          ]
+        },
+        {
+          "heading": "Atendimento",
+          "paragraphs": [
+            "Aplicativo ou suporte@prontoaiapp.com.br. Site: www.prontoaiapp.com.br."
+          ]
+        }
+      ]
+    },
+    {
       "version": "2.0",
       "effectiveDate": "2026-12-17",
       "publishedDate": "2026-12-17",
@@ -1342,6 +1610,68 @@ const releases:Record<string,PublishedVersion[]>={
   ],
   "politica-de-fretes": [
     {
+      "version": "2.1",
+      "effectiveDate": "2026-12-19",
+      "publishedDate": "2026-12-19",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Estas condições complementam os [Termos Gerais de Uso](/legal/termos-gerais-de-uso) e a [Política de Privacidade](/legal/politica-de-privacidade), conforme a modalidade e o perfil. Os direitos legais prevalecem. Consulte a [Central Jurídica](/legal) para as demais condições aplicáveis."
+          ]
+        },
+        {
+          "heading": "Solicitação e negociação",
+          "paragraphs": [
+            "O Cliente deve informar retirada e destino completos, remetente, destinatário, conteúdo, valor, peso, dimensões, tipo de veículo e necessidade de ajudantes, espera, carga ou descarga. O valor de referência considera as características informadas; Cliente e freteiro negociam livremente o preço, sem limite percentual. Adicionais devem ser informados e aprovados antes de serem cobrados.",
+            "Recomenda-se valor de carga de até R$ 1.000,00 por frete, independentemente do veículo. Não constitui teto de contratação, seguro ou limite indenizatório. Carga de valor superior pode ser solicitada, observadas restrições legais e operacionais."
+          ]
+        },
+        {
+          "heading": "Peso, dimensões e escolha do veículo",
+          "paragraphs": [
+            "Os parâmetros abaixo são referências operacionais recomendadas, não garantia de capacidade nem limites legais universais. A contratação depende da categoria habilitada, do veículo, equipamento, capacidade de carga útil, dimensões internas, abertura, distribuição de peso e regras legais aplicáveis. Prevalece sempre a condição mais restritiva. Informe o peso bruto (incluindo embalagens), a quantidade e as dimensões externas de cada volume. Não exceda a capacidade efetiva; quando necessário, selecione outro veículo ou modalidade. Medidas em comprimento × largura × altura.",
+            "- Utilitário / pickup — Até 500 kg — 180 × 130 × 110 cm",
+            "- Van — Até 1.000 kg — 270 × 180 × 160 cm",
+            "- Carreto / caminhão leve — Até 1.500 kg — 300 × 180 × 200 cm",
+            "- Caminhão de maior capacidade — Conforme veículo — Conforme carroceria",
+            "- Guincho plataforma — Conforme veículo — Conforme plataforma",
+            "- Munck / guindaste — Conforme equipamento — Conforme capacidade operacional",
+            "As categorias dependem da disponibilidade e habilitação. Bicicletas, motos e carros, quando habilitados para fretes, seguem as referências de Entregas ou as condições específicas previamente informadas, sempre dentro da capacidade legal e efetiva. Consulte [Padrões e Condições de Transporte](/padroes-de-transporte)."
+          ]
+        },
+        {
+          "heading": "Carregamento, acondicionamento e recusa",
+          "paragraphs": [
+            "Informe antes da contratação quem realizará carga e descarga, disponibilidade de ajudantes, escadas, elevadores, restrições de acesso e necessidade de desmontagem ou equipamentos. A execução deverá respeitar as condições combinadas, a aptidão dos envolvidos e a segurança; adicionais dependem de informação e aceite prévios.",
+            "O acondicionamento adequado é obrigatório. Não transporte carga solta, com risco de queda, vazamento, deslocamento ou que comprometa visibilidade, condução ou segurança. Utilize dispositivos de contenção e amarração apropriados, conforme a regulamentação aplicável; não use cordas como amarração de carga onde essa prática for vedada. O condutor verifica a fixação durante o percurso. Itens sujeitos a cuidados especiais só são admitidos quando legalmente permitidos e a modalidade estiver habilitada.",
+            "As exigências específicas de embalagem e motivos de recusa constam na [Política de Itens Proibidos e Condições de Transporte](/legal/politica-de-transporte-e-mercadorias).",
+            "Antes de coletar, o profissional verifica externamente embalagem, condições aparentes, peso e dimensões informados e compatibilidade, sem abrir a embalagem sem motivo legítimo. Havendo risco ou divergência, registra o motivo e, quando possível, evidências fotográficas, comunica o suporte e recusa justificadamente a coleta. Não deve iniciar transporte inseguro. Após a coleta, mantenha a guarda e siga orientação de devolução ou destinação legal e autorizada, sem abandono.",
+            "Eventual taxa por irregularidade imputável ao contratante será analisada conforme a Política de Cancelamentos e Reembolsos, as condições informadas na contratação e os direitos legais; não há cobrança automática por toda recusa. A responsabilidade de cada participante será apurada conforme a causa, sem exclusão de direitos legais."
+          ]
+        },
+        {
+          "heading": "Regularidade e segurança",
+          "paragraphs": [
+            "O veículo deve ser compatível com carga e rota. O transportador deve manter habilitação, registros, licenças, documentos e seguros obrigatórios aplicáveis à atividade; o contratante fornece documentos fiscais ou declaração de conteúdo quando exigíveis. O ProntoAí não oferece seguro próprio de carga, acidente ou serviço atualmente. Isso não dispensa seguro obrigatório de quem a lei indicar como responsável pela contratação.",
+            "O transportador registra início de coleta, coleta concluída, rota e entrega, protege a carga e não a abandona. Só deverá entregá-la a destinatário ou terceiro autorizado, com a comprovação aplicável. Em pane ou impossibilidade de continuidade, comunicar suporte e seguir alternativa segura de transferência autorizada, devolução ou outra destinação legítima; capacidade, compatibilidade e segurança condicionam a substituição."
+          ]
+        },
+        {
+          "heading": "Ausência, cancelamento e avaria",
+          "paragraphs": [
+            "Na ausência do responsável no destino, registrar chegada, tentar contato e aguardar 10 minutos. Priorizar devolução ao remetente ou guarda temporária autorizada de não perecíveis; para perecíveis, retorno quando viável ou descarte documentado e autorizado conforme a lei. Retorno adicional poderá ser cobrado quando cabível, informado e sem duplicidade. Cancelamento após coleta não extingue deveres de guarda e destinação. Comunicar avaria, não entrega, extravio ou fraude ao suporte, preservando evidências. Aplicam-se as políticas de cancelamentos e repasses, sem limitação de direitos legais."
+          ]
+        },
+        {
+          "heading": "Atendimento",
+          "paragraphs": [
+            "Aplicativo ou suporte@prontoaiapp.com.br. Site: www.prontoaiapp.com.br."
+          ]
+        }
+      ]
+    },
+    {
       "version": "2.0",
       "effectiveDate": "2026-12-17",
       "publishedDate": "2026-12-17",
@@ -1382,6 +1712,90 @@ const releases:Record<string,PublishedVersion[]>={
     }
   ],
   "politica-de-transporte-e-mercadorias": [
+    {
+      "version": "2.1",
+      "effectiveDate": "2026-12-19",
+      "publishedDate": "2026-12-19",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Estas condições complementam os [Termos Gerais de Uso](/legal/termos-gerais-de-uso) e a [Política de Privacidade](/legal/politica-de-privacidade), conforme a modalidade e o perfil. Os direitos legais prevalecem. Consulte a [Central Jurídica](/legal) para as demais condições aplicáveis."
+          ]
+        },
+        {
+          "heading": "Itens não aceitos",
+          "paragraphs": [
+            "Não solicite transporte de mercadorias ilícitas, roubadas, de circulação proibida, drogas ilícitas, explosivos, armas ou munições sem autorização, materiais perigosos sem habilitação e condições legalmente exigidas, ou qualquer item vedado pela legislação e pelas regras apresentadas antes da contratação. Não declare conteúdo falso nem utilize categorias ou veículos incompatíveis. O transportador pode recusar carga que represente risco, divergência relevante ou irregularidade, comunicando os motivos ao suporte."
+          ]
+        },
+        {
+          "heading": "Itens condicionados",
+          "paragraphs": [
+            "Produtos perecíveis, alimentos, frágeis, medicamentos, bebidas, volumes de grande peso ou dimensões e itens sujeitos a regras especiais só poderão ser aceitos quando a categoria estiver habilitada, o transporte for permitido e as condições legais, sanitárias, de acondicionamento e segurança forem atendidas. O remetente informa essas características e providencia embalagem adequada. O transportador deve observar suas obrigações de guarda e diligência. Não se admite superar a capacidade do veículo ou transportar carga sem os documentos, licenças ou seguros obrigatórios aplicáveis."
+          ]
+        },
+        {
+          "heading": "Peso e dimensões",
+          "paragraphs": [
+            "Os parâmetros abaixo são referências operacionais recomendadas, não garantia de capacidade nem limites legais universais. A contratação depende da categoria habilitada, do veículo, equipamento, capacidade de carga útil, dimensões internas, abertura, distribuição de peso e regras legais aplicáveis. Prevalece sempre a condição mais restritiva. Informe o peso bruto (incluindo embalagens), a quantidade e as dimensões externas de cada volume. Não exceda a capacidade efetiva; quando necessário, selecione outro veículo ou modalidade. Medidas em comprimento × largura × altura.",
+            "Consulte as tabelas na [Política de Entregas](/legal/politica-de-entregas), na [Política de Fretes](/legal/politica-de-fretes) e em [Padrões e Condições de Transporte](/padroes-de-transporte)."
+          ]
+        },
+        {
+          "heading": "Acondicionamento obrigatório",
+          "paragraphs": [
+            "O acondicionamento adequado é obrigatório. Não transporte carga solta, com risco de queda, vazamento, deslocamento ou que comprometa visibilidade, condução ou segurança. Utilize dispositivos de contenção e amarração apropriados, conforme a regulamentação aplicável; não use cordas como amarração de carga onde essa prática for vedada. O condutor verifica a fixação durante o percurso. Itens sujeitos a cuidados especiais só são admitidos quando legalmente permitidos e a modalidade estiver habilitada.",
+            "- Documentos — Envelope fechado e protegido contra umidade.",
+            "- Mercadorias em geral — Embalagem resistente, fechada e adequada à mercadoria.",
+            "- Produtos frágeis — Proteção interna contra impactos, preenchimento de espaços vazios e identificação de fragilidade.",
+            "- Líquidos permitidos — Recipientes vedados, protegidos contra vazamentos e acomodados de forma segura.",
+            "- Alimentos e perecíveis — Embalagem fechada, higiênica, apropriada ao alimento e à conservação necessária; frutas e outros perecíveis devem estar protegidos contra esmagamento e contaminação.",
+            "- Eletrônicos — Proteção contra impactos, umidade e movimentação; embalagem original ou equivalente quando adequada.",
+            "- Vidros e espelhos — Proteção reforçada nas superfícies e quinas, identificação de fragilidade e contenção compatível.",
+            "- Móveis — Proteção de superfícies, quinas e componentes soltos; desmontagem quando necessária e combinada.",
+            "- Eletrodomésticos — Proteção e posição de transporte conforme orientação do fabricante.",
+            "- Materiais de construção — Embalagem ou contenção apropriada ao peso, formato e características do material.",
+            "- Cargas volumosas — Proteção, contenção e fixação adequadas, com veículo compatível.",
+            "- Refrigerados e congelados — Acondicionamento com conservação adequada durante todo o trajeto, somente nas modalidades habilitadas."
+          ]
+        },
+        {
+          "heading": "Responsabilidades pela carga",
+          "paragraphs": [
+            "- Remetente ou comércio — Declarar conteúdo, quantidade, valor, peso e dimensões reais; embalar, sinalizar fragilidade, informar cuidados, acessos e necessidade de ajudantes, e fornecer documentação exigível.",
+            "- Entregador ou freteiro — Verificar a embalagem externamente e a compatibilidade aparente; acomodar, distribuir e fixar a carga com dispositivos adequados; preservar a segurança, guarda e integridade durante o transporte e registrar ocorrências.",
+            "- ProntoAí — Disponibilizar tecnologia de intermediação, informações, registros e atendimento; analisar ocorrências e observar as responsabilidades legalmente atribuídas à Plataforma.",
+            "Informe antes da contratação quem realizará carga e descarga, disponibilidade de ajudantes, escadas, elevadores, restrições de acesso e necessidade de desmontagem ou equipamentos. A execução deverá respeitar as condições combinadas, a aptidão dos envolvidos e a segurança; adicionais dependem de informação e aceite prévios."
+          ]
+        },
+        {
+          "heading": "Inspeção e direito de recusa",
+          "paragraphs": [
+            "Antes de coletar, o profissional verifica externamente embalagem, condições aparentes, peso e dimensões informados e compatibilidade, sem abrir a embalagem sem motivo legítimo. Havendo risco ou divergência, registra o motivo e, quando possível, evidências fotográficas, comunica o suporte e recusa justificadamente a coleta. Não deve iniciar transporte inseguro. Após a coleta, mantenha a guarda e siga orientação de devolução ou destinação legal e autorizada, sem abandono.",
+            "- Embalagem inadequada, aberta, danificada ou com vazamento que comprometa a segurança.",
+            "- Peso, dimensões, quantidade ou conteúdo com divergência relevante em relação à solicitação.",
+            "- Carga incompatível com veículo, equipamento, acesso ou rota, ou que não possa ser fixada com segurança.",
+            "- Mercadoria proibida ou restrita sem condições legais ou operacionais atendidas.",
+            "- Ausência de documentação, licença ou seguro obrigatório aplicável.",
+            "- Carregamento ou descarregamento sem condições seguras.",
+            "Eventual taxa por irregularidade imputável ao contratante será analisada conforme a Política de Cancelamentos e Reembolsos, as condições informadas na contratação e os direitos legais; não há cobrança automática por toda recusa. A responsabilidade de cada participante será apurada conforme a causa, sem exclusão de direitos legais."
+          ]
+        },
+        {
+          "heading": "Valores e evidências",
+          "paragraphs": [
+            "Recomenda-se mercadoria de até R$ 500,00 em Entregas e R$ 1.000,00 em Fretes, independentemente do veículo; não são limites contratuais nem de indenização. Declare o valor real; a ausência de seguro próprio do ProntoAí não elimina responsabilidade legal. Fotografias, comprovantes e código de segurança poderão ser exigidos conforme modalidade. Se houver divergência, risco ou item proibido, interrompa o fluxo quando seguro e acione o suporte. Após coleta, mantenha a guarda até devolução ou destinação legal e autorizada. Não abandone nem descarte arbitrariamente a carga."
+          ]
+        },
+        {
+          "heading": "Atendimento",
+          "paragraphs": [
+            "Aplicativo ou suporte@prontoaiapp.com.br. Site: www.prontoaiapp.com.br."
+          ]
+        }
+      ]
+    },
     {
       "version": "2.0",
       "effectiveDate": "2026-12-17",
@@ -1515,6 +1929,74 @@ const releases:Record<string,PublishedVersion[]>={
     }
   ],
   "politica-de-produtos-restritos": [
+    {
+      "version": "1.2",
+      "effectiveDate": "2026-12-19",
+      "publishedDate": "2026-12-19",
+      "sections": [
+        {
+          "heading": "1 Finalidade e aplicação",
+          "paragraphs": [
+            "Esta Política disciplina a solicitação, oferta, negociação, venda e entrega de produtos por meio da modalidade Venda com Entrega do ProntoAí Empresas (Operation OPs). Aplica-se a clientes, empresas e comércios parceiros, seus colaboradores e transportadores, conforme sua participação na operação. Integra os Termos Gerais de Uso e as condições empresariais, sem afastar os direitos assegurados pela legislação.",
+            "O cliente descreve o produto desejado e o estabelecimento apresenta a proposta, sem catálogo de produtos na Plataforma. A ausência de catálogo não autoriza a oferta de itens proibidos nem dispensa a informação adequada sobre os itens negociados. Esta Política também se aplica a descrições, propostas, mensagens, imagens e demais recursos disponíveis. O transporte deve cumprir, adicionalmente, a Política de Itens Proibidos e Condições de Transporte."
+          ]
+        },
+        {
+          "heading": "2 Produtos não admitidos na Plataforma",
+          "paragraphs": [
+            "Não é permitida a intermediação comercial das categorias abaixo, inclusive quando a venda de um item específico possa ser autorizada fora da Plataforma por regime próprio:",
+            "- Produtos ilícitos ou irregulares: drogas ilícitas, mercadorias roubadas, furtadas, contrabandeadas, falsificadas ou pirateadas; produtos cuja origem lícita não possa ser demonstrada; itens objeto de proibição ou recolhimento oficial.",
+            "- Armas e materiais de risco: armas de fogo, munições, explosivos, fogos de artifício, materiais radioativos, substâncias ilícitas ou sujeitas a controle especial incompatível com a operação.",
+            "- Tabaco e similares: cigarros, charutos e outros produtos fumígenos; dispositivos eletrônicos para fumar, refis, componentes e acessórios destinados a esses dispositivos.",
+            "- Animais e patrimônio protegido: animais vivos, fauna silvestre, espécies protegidas e itens de origem animal ou vegetal cuja circulação seja vedada; patrimônio cultural comercializado irregularmente.",
+            "- Outras operações incompatíveis: medicamentos sujeitos a controle especial, documentos ou credenciais de terceiros, instrumentos de fraude, dados pessoais comercializados irregularmente, valores monetários, cartões ou créditos utilizados como substitutos indevidos de dinheiro e produtos cuja venda exija controles não disponíveis na Plataforma.",
+            "A lista é exemplificativa. A Plataforma poderá impedir produtos que violem a lei, esta Política ou as condições operacionais previamente informadas."
+          ]
+        },
+        {
+          "heading": "3 Produtos sujeitos a condições especiais",
+          "paragraphs": [
+            "As categorias a seguir só podem ser negociadas quando a funcionalidade correspondente estiver habilitada, o estabelecimento estiver devidamente regularizado e todos os controles legais, sanitários, de segurança e de entrega aplicáveis estiverem disponíveis. Sem essas condições, a operação não poderá ser concluída pela Plataforma.",
+            "- Bebidas alcoólicas: somente por estabelecimento apto à comercialização, para comprador e destinatário maiores de 18 anos. A entrega depende da confirmação de idade por documento oficial, quando necessária, e deve ser recusada se houver dúvida não resolvida, ausência de confirmação ou destinatário menor de idade. Não se admite deixar a bebida sem entrega a adulto identificado. O cadastro de maioridade, por si só, não substitui a verificação exigível na operação. Não haverá habilitação dessa categoria sem fluxo efetivo de controle de idade.",
+            "- Farmácias e produtos de saúde: produtos de higiene, cosméticos e demais itens de comercialização regular podem ser ofertados por estabelecimentos habilitados, respeitadas as exigências sanitárias. Medicamentos, inclusive os isentos de prescrição e produtos sujeitos a receita, não serão negociados pelo ProntoAí até que exista modalidade específica juridicamente validada, compatível com a regulamentação da Anvisa e com os requisitos de dispensação remota. Medicamentos sujeitos a controle especial permanecem vedados nesta Política.",
+            "- Alimentos e perecíveis: alimentos preparados, refrigerados, congelados ou de origem animal exigem procedência regular, informações sobre composição e alergênicos quando aplicáveis, validade, condições sanitárias, acondicionamento seguro e conservação adequada ao longo da entrega. Não se admite alimento impróprio ao consumo, vencido ou com cadeia de conservação comprometida.",
+            "- Produtos químicos e materiais de construção: tintas, impermeabilizantes, saneantes, produtos de limpeza, baterias e outros materiais devem ser legalmente regularizados quando exigido. Produtos classificados como perigosos, que necessitem de transporte especializado ou habilitação específica, só poderão ser considerados em modalidade expressamente habilitada e legalmente compatível, ressalvadas as proibições do item 2. A entrega convencional não pode ser usada para contornar essas exigências.",
+            "- Eletrônicos, móveis e mercadorias volumosas ou frágeis: a comercialização não é proibida apenas pelo tamanho, peso, fragilidade ou preço. A entrega exige veículo, capacidade e embalagem adequados e cumprimento das condições de segurança e de transporte. Produtos com valor superior aos valores recomendados não adquirem cobertura securitária por esse motivo.",
+            "Os valores recomendados para mercadorias transportadas pelo ProntoAí são R$ 500,00 em Entregas e R$ 1.000,00 em Fretes. São orientações de segurança e não limites de valor de venda, contratação ou indenização. O valor real deverá ser informado quando solicitado. O ProntoAí não oferece seguro próprio atualmente."
+          ]
+        },
+        {
+          "heading": "4 Obrigações do estabelecimento e do cliente",
+          "paragraphs": [
+            "O estabelecimento deve informar com clareza, antes da confirmação da compra, o produto, as características relevantes, marca ou especificação quando aplicável, quantidade, disponibilidade, preço, despesas de entrega, condições de conservação, restrições, prazo estimado e demais informações legalmente exigidas. Deve obter a aprovação do cliente antes de substituir produto ou alterar condições relevantes.",
+            "O estabelecimento responde pela legitimidade da oferta, regularidade e origem do produto, licenças, autorizações, documentos fiscais quando exigíveis, qualidade, validade, preparo, embalagem, instruções de manuseio, garantias legais e atendimento de suas obrigações de fornecedor. Deve suspender ofertas de item irregular ou recolhido e cooperar com o atendimento e as autoridades competentes.",
+            "O cliente deve fornecer informações verdadeiras, confirmar a proposta e observar as restrições aplicáveis. Não pode solicitar produto proibido, ocultar seu conteúdo ou induzir o estabelecimento ou transportador a descumprir esta Política."
+          ]
+        },
+        {
+          "heading": "5 Entrega e incompatibilidade operacional",
+          "paragraphs": [
+            "O estabelecimento pode usar entregador próprio ou contratar entrega intermediada pelo ProntoAí, conforme a funcionalidade habilitada. Em ambas as hipóteses, continuam aplicáveis as exigências legais desta Política. Na entrega intermediada, devem ser observadas as políticas de Entregas, Fretes e Transporte e as condições do veículo contratado.",
+            "O transportador poderá recusar a coleta diante de risco, item proibido, embalagem inadequada, divergência relevante ou incompatibilidade com o veículo, registrando o motivo pelos canais disponíveis. Após a coleta, deverá preservar a guarda e comunicar o suporte para orientação sobre devolução ou destinação legal e segura, sem abandono ou descarte arbitrário.",
+            "Para entregas intermediadas, o estabelecimento deve declarar peso, dimensões e conteúdo reais e cumprir o padrão obrigatório de acondicionamento, inclusive conservação e proteção apropriadas, conforme a [Política de Itens Proibidos e Condições de Transporte](/legal/politica-de-transporte-e-mercadorias) e o guia [Padrões e Condições de Transporte](/padroes-de-transporte). A aceitação depende de veículo e modalidade compatíveis; a recusa justificada e eventuais cobranças seguem as políticas de transporte e cancelamento, preservados os direitos legais."
+          ]
+        },
+        {
+          "heading": "6 Ocorrências e medidas de proteção",
+          "paragraphs": [
+            "Em caso de oferta irregular, suspeita fundamentada de fraude, risco sanitário, descumprimento ou ordem de autoridade competente, a Plataforma poderá impedir a negociação, cancelar a solicitação quando cabível, remover ofertas, restringir funcionalidades, suspender ou encerrar a conta, conforme gravidade e regras aplicáveis. Medidas urgentes poderão ser adotadas para evitar dano; haverá comunicação e possibilidade de contestação pelo suporte quando cabível.",
+            "O atendimento analisará pedidos de restituição e conflitos conforme os Termos Gerais, a Política de Cancelamentos e Reembolsos e a legislação. Não será aplicada taxa de cancelamento ao cliente em razão de irregularidade imputável ao fornecedor ou à Plataforma, nem quando a legislação determinar a restituição integral. A Garantia Operacional de 48 horas do módulo Serviços não substitui as garantias legais dos produtos comercializados."
+          ]
+        },
+        {
+          "heading": "7 Responsabilidades e vigência",
+          "paragraphs": [
+            "O ProntoAí disponibiliza tecnologia de intermediação e não é, por essa razão, fabricante, vendedor ou prestador direto de todos os serviços negociados. Cada participante responde por suas atividades, sem excluir as responsabilidades legalmente atribuídas à Plataforma. Alterações relevantes desta Política serão informadas pelos canais oficiais, observadas as regras legais e contratuais; restrições legais supervenientes serão aplicadas conforme exigido.",
+            "Atendimento: pelo aplicativo ou suporte@prontoaiapp.com.br. Site: www.prontoaiapp.com.br."
+          ]
+        }
+      ]
+    },
     {
       "version": "1.1",
       "effectiveDate": "2026-12-19",
