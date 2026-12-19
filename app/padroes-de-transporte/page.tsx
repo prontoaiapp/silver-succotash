@@ -1,5 +1,4 @@
 import Link from 'next/link';
-import {Crumb} from '../../components/V4Pages';
 import {transportGuide as guide} from '../../lib/transport-guide';
 import styles from './transport.module.css';
 
@@ -9,7 +8,7 @@ function VehicleTable({rows,label}:{rows:ReadonlyArray<readonly [string,string,s
   return <div className={styles.tableWrap}><table aria-label={label}><thead><tr><th scope="col">Veículo</th><th scope="col">Peso recomendado</th><th scope="col">Dimensões ou volume de referência</th></tr></thead><tbody>{rows.map(([vehicle,weight,dimensions])=><tr key={vehicle}><th scope="row">{vehicle}</th><td>{weight}</td><td>{dimensions}</td></tr>)}</tbody></table></div>;
 }
 export default function Page(){
- return <div className={styles.guide}><Crumb title="Padrões e Condições de Transporte"/>
+ return <div className={styles.guide}><div className="crumb"><Link href="/legal">Central Jurídica</Link> › Padrões e Condições de Transporte</div>
  <header className={styles.hero}><div><h1>Padrões e condições de transporte</h1><p>Confira o veículo adequado, prepare sua mercadoria e saiba o que pode impedir a coleta.</p></div><div className={styles.quick}><strong>Antes de solicitar</strong><ul><li>Informe peso, dimensões e conteúdo reais.</li><li>Escolha um veículo compatível.</li><li>Embale e identifique a carga.</li></ul></div></header>
  <nav className={styles.contents} aria-label="Nesta página">{[['entregas','Entregas'],['fretes','Fretes'],['embalagens','Embalagens'],['responsabilidades','Responsabilidades'],['recusa','Direito de recusa']].map(([id,label])=><a key={id} href={'#'+id}>{label}</a>)}</nav>
  <aside className={styles.note}><strong>Como interpretar as tabelas</strong><p>{guide.referencia}</p></aside>
