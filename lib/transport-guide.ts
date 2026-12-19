@@ -23,6 +23,16 @@ export const transportGuide = {
   ],
   "fretes": [
     [
+      "Carro hatch",
+      "Até 200 kg",
+      "Até 200 L"
+    ],
+    [
+      "Carro sedan",
+      "Até 300 kg",
+      "Até 375 L"
+    ],
+    [
       "Utilitário / pickup",
       "Até 500 kg",
       "180 × 130 × 110 cm"

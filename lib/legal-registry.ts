@@ -1610,6 +1610,70 @@ const releases:Record<string,PublishedVersion[]>={
   ],
   "politica-de-fretes": [
     {
+      "version": "2.2",
+      "effectiveDate": "2026-12-19",
+      "publishedDate": "2026-12-19",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Estas condições complementam os [Termos Gerais de Uso](/legal/termos-gerais-de-uso) e a [Política de Privacidade](/legal/politica-de-privacidade), conforme a modalidade e o perfil. Os direitos legais prevalecem. Consulte a [Central Jurídica](/legal) para as demais condições aplicáveis."
+          ]
+        },
+        {
+          "heading": "Solicitação e negociação",
+          "paragraphs": [
+            "O Cliente deve informar retirada e destino completos, remetente, destinatário, conteúdo, valor, peso, dimensões, tipo de veículo e necessidade de ajudantes, espera, carga ou descarga. O valor de referência considera as características informadas; Cliente e freteiro negociam livremente o preço, sem limite percentual. Adicionais devem ser informados e aprovados antes de serem cobrados.",
+            "Recomenda-se valor de carga de até R$ 1.000,00 por frete, independentemente do veículo. Não constitui teto de contratação, seguro ou limite indenizatório. Carga de valor superior pode ser solicitada, observadas restrições legais e operacionais."
+          ]
+        },
+        {
+          "heading": "Peso, dimensões e escolha do veículo",
+          "paragraphs": [
+            "Os parâmetros abaixo são referências operacionais recomendadas, não garantia de capacidade nem limites legais universais. A contratação depende da categoria habilitada, do veículo, equipamento, capacidade de carga útil, dimensões internas, abertura, distribuição de peso e regras legais aplicáveis. Prevalece sempre a condição mais restritiva. Informe o peso bruto (incluindo embalagens), a quantidade e as dimensões externas de cada volume. Não exceda a capacidade efetiva; quando necessário, selecione outro veículo ou modalidade. Medidas em comprimento × largura × altura.",
+            "- Carro hatch — Até 200 kg — Até 200 L",
+            "- Carro sedan — Até 300 kg — Até 375 L",
+            "- Utilitário / pickup — Até 500 kg — 180 × 130 × 110 cm",
+            "- Van — Até 1.000 kg — 270 × 180 × 160 cm",
+            "- Carreto / caminhão leve — Até 1.500 kg — 300 × 180 × 200 cm",
+            "- Caminhão de maior capacidade — Conforme veículo — Conforme carroceria",
+            "- Guincho plataforma — Conforme veículo — Conforme plataforma",
+            "- Munck / guindaste — Conforme equipamento — Conforme capacidade operacional",
+            "As categorias dependem da disponibilidade e habilitação. Para hatch e sedan no módulo Fretes, aplicam-se as referências desta tabela, diferentes das de Entregas. A capacidade de carga útil remanescente, descontados condutor, ocupantes e demais itens transportados, e o espaço efetivamente disponível prevalecem quando inferiores aos valores indicados. Bicicletas e motos, quando habilitadas para fretes, seguem as referências de Entregas ou as condições específicas previamente informadas. Consulte [Padrões e Condições de Transporte](/padroes-de-transporte)."
+          ]
+        },
+        {
+          "heading": "Carregamento, acondicionamento e recusa",
+          "paragraphs": [
+            "Informe antes da contratação quem realizará carga e descarga, disponibilidade de ajudantes, escadas, elevadores, restrições de acesso e necessidade de desmontagem ou equipamentos. A execução deverá respeitar as condições combinadas, a aptidão dos envolvidos e a segurança; adicionais dependem de informação e aceite prévios.",
+            "O acondicionamento adequado é obrigatório. Não transporte carga solta, com risco de queda, vazamento, deslocamento ou que comprometa visibilidade, condução ou segurança. Utilize dispositivos de contenção e amarração apropriados, conforme a regulamentação aplicável; não use cordas como amarração de carga onde essa prática for vedada. O condutor verifica a fixação durante o percurso. Itens sujeitos a cuidados especiais só são admitidos quando legalmente permitidos e a modalidade estiver habilitada.",
+            "As exigências específicas de embalagem e motivos de recusa constam na [Política de Itens Proibidos e Condições de Transporte](/legal/politica-de-transporte-e-mercadorias).",
+            "Antes de coletar, o profissional verifica externamente embalagem, condições aparentes, peso e dimensões informados e compatibilidade, sem abrir a embalagem sem motivo legítimo. Havendo risco ou divergência, registra o motivo e, quando possível, evidências fotográficas, comunica o suporte e recusa justificadamente a coleta. Não deve iniciar transporte inseguro. Após a coleta, mantenha a guarda e siga orientação de devolução ou destinação legal e autorizada, sem abandono.",
+            "Eventual taxa por irregularidade imputável ao contratante será analisada conforme a Política de Cancelamentos e Reembolsos, as condições informadas na contratação e os direitos legais; não há cobrança automática por toda recusa. A responsabilidade de cada participante será apurada conforme a causa, sem exclusão de direitos legais."
+          ]
+        },
+        {
+          "heading": "Regularidade e segurança",
+          "paragraphs": [
+            "O veículo deve ser compatível com carga e rota. O transportador deve manter habilitação, registros, licenças, documentos e seguros obrigatórios aplicáveis à atividade; o contratante fornece documentos fiscais ou declaração de conteúdo quando exigíveis. O ProntoAí não oferece seguro próprio de carga, acidente ou serviço atualmente. Isso não dispensa seguro obrigatório de quem a lei indicar como responsável pela contratação.",
+            "O transportador registra início de coleta, coleta concluída, rota e entrega, protege a carga e não a abandona. Só deverá entregá-la a destinatário ou terceiro autorizado, com a comprovação aplicável. Em pane ou impossibilidade de continuidade, comunicar suporte e seguir alternativa segura de transferência autorizada, devolução ou outra destinação legítima; capacidade, compatibilidade e segurança condicionam a substituição."
+          ]
+        },
+        {
+          "heading": "Ausência, cancelamento e avaria",
+          "paragraphs": [
+            "Na ausência do responsável no destino, registrar chegada, tentar contato e aguardar 10 minutos. Priorizar devolução ao remetente ou guarda temporária autorizada de não perecíveis; para perecíveis, retorno quando viável ou descarte documentado e autorizado conforme a lei. Retorno adicional poderá ser cobrado quando cabível, informado e sem duplicidade. Cancelamento após coleta não extingue deveres de guarda e destinação. Comunicar avaria, não entrega, extravio ou fraude ao suporte, preservando evidências. Aplicam-se as políticas de cancelamentos e repasses, sem limitação de direitos legais."
+          ]
+        },
+        {
+          "heading": "Atendimento",
+          "paragraphs": [
+            "Aplicativo ou suporte@prontoaiapp.com.br. Site: www.prontoaiapp.com.br."
+          ]
+        }
+      ]
+    },
+    {
       "version": "2.1",
       "effectiveDate": "2026-12-19",
       "publishedDate": "2026-12-19",
