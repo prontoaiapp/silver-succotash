@@ -1,0 +1,7 @@
+# Segurança do site institucional
+- Next.js 15.5.31 e PostCSS 8.5.35 fixados no lockfile. Executar npm ci, npm run security:check e npm run build nas atualizações.
+- CSP de produção permite os scripts próprios e os provedores de métricas explicitamente listados. Scripts inline ainda são permitidos para manter o Next.js estático e o SEO. A política de preview não limita scripts de ferramentas de inspeção da Vercel.
+- Pré-cadastros: validação de contato e trava contra envio simultâneo no navegador; o endpoint legado e o esquema de campos são preservados. O navegador não confirma a persistência do envio no modo no-cors.
+- Clientes/profissionais/comércio: o campo opiniao contém o aceite declarado das versões publicadas e a data informada pelo navegador. Atualize a versão em lib/lead-safety.ts em cada publicação dos Termos e da Política de Privacidade, em conjunto com o registro jurídico. Isso não é um log de aceite confiável do servidor.
+- Próxima etapa, a validar com o responsável pelo Apps Script: validação do lado servidor, limites distribuídos de solicitações, proteção contra fórmulas em planilhas, antirrobô com verificação de token no servidor, confirmação de persistência e registro de aceite com data do servidor. Não ativar bloqueios ou alterar o endpoint até confirmar o recebimento em teste autorizado.
+- Preservar DNS, MX, SPF, DKIM, DMARC, links e redirecionamentos de cadastro.

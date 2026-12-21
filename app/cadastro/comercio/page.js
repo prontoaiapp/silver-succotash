@@ -1,7 +1,8 @@
 'use client';
 
 import Link from 'next/link';
-import { useMemo, useState } from 'react';
+import {useMemo,useState,useRef} from 'react';
+import {validateLeadContact,appendAcceptance} from '../../../lib/lead-safety';
 
 const SCRIPT_URL='https://script.google.com/macros/s/AKfycbxCRF7NdxVTNplnXwUjR-PUgTAd0xnh7J5Qj5cDFtVc5YDNQ0tgM6bmOpCPGWLubLC3/exec';
 const cidades=['Santos','São Vicente','Praia Grande','Guarujá','Cubatão','Peruíbe','Itanhaém','Mongaguá','Itariri','Outra cidade'];
@@ -11,7 +12,7 @@ const Field=({label,children})=><div className="field"><label>{label}</label>{ch
 
 export default function CadastroComercio(){
   const [form,setForm]=useState({nomeEstabelecimento:'',responsavel:'',whatsapp:'',email:'',cidade:'',cidadeOutro:'',bairro:'',segmento:'',segmentoOutro:'',fazEntregas:'',comoEntrega:[],volumeDia:'',picoAumenta:'',volumePico:'',variosEntregadores:'',sobDemanda:'',interesseFuturo:'',instagram:'',endereco:'',observacao:'',origem:'WhatsApp / Prospecção',indicacao:'',aceite:false,marketing:false});
-  const [status,setStatus]=useState('idle');
+  const [status,setStatus]=useState('idle'); const sendingRef=useRef(false);
   const [erro,setErro]=useState('');
   const fazEntregas=form.fazEntregas==='sim'||form.fazEntregas==='as_vezes';
   const cidadeFinal=form.cidade==='Outra cidade'?form.cidadeOutro:form.cidade;
@@ -45,17 +46,17 @@ export default function CadastroComercio(){
   },[form,fazEntregas,segmentoFinal]);
 
   async function submit(e){
-    e.preventDefault();setErro('');
+    e.preventDefault();if(sendingRef.current)return;setErro('');
     if(!form.nomeEstabelecimento||!form.responsavel||!form.whatsapp||!cidadeFinal||!form.bairro||!segmentoFinal||!form.fazEntregas){setErro('Preencha os campos obrigatórios.');return;}
     if(fazEntregas&&(!form.comoEntrega.length||!form.volumeDia||!form.variosEntregadores||!form.sobDemanda)){setErro('Complete as informações sobre suas entregas.');return;}
     if(!fazEntregas&&!form.interesseFuturo){setErro('Informe se teria interesse em usar entregas futuramente.');return;}
     if(!form.aceite){setErro('É necessário aceitar os Termos de Uso e a Política de Privacidade.');return;}
-    setStatus('sending');
-    const dados={origem:form.origem,nome:form.responsavel,whatsapp:form.whatsapp,email:form.email,cidade:cidadeFinal,tipo:'Comércio',ocupacao:`Entregas - Segmento: ${segmentoFinal}`,avaliacao:'',indicaria:form.indicacao,opiniao};
-    try{await fetch(SCRIPT_URL,{method:'POST',mode:'no-cors',body:new URLSearchParams(dados)});setStatus('success');window.scrollTo({top:0,behavior:'smooth'});}catch{setStatus('idle');setErro('Não foi possível enviar agora. Tente novamente.');}
+    const contactError=validateLeadContact({nome:form.responsavel,whatsapp:form.whatsapp,email:form.email,cidade:cidadeFinal});if(contactError){setErro(contactError);return;}sendingRef.current=true;setStatus('sending');
+    const dados={origem:form.origem,nome:form.responsavel,whatsapp:form.whatsapp,email:form.email,cidade:cidadeFinal,tipo:'Comércio',ocupacao:`Entregas - Segmento: ${segmentoFinal}`,avaliacao:'',indicaria:form.indicacao,opiniao:appendAcceptance(opiniao)};
+    try{await fetch(SCRIPT_URL,{method:'POST',mode:'no-cors',body:new URLSearchParams(dados)});setStatus('success');window.scrollTo({top:0,behavior:'smooth'});}catch{setStatus('idle');setErro('Não foi possível enviar agora. Tente novamente.');}finally{sendingRef.current=false}
   }
 
-  if(status==='success')return <main className="page"><div className="shell success"><img src="/logo-prontoai.webp" alt="ProntoAí"/><div className="check">✓</div><h1>Cadastro realizado!</h1><p>Seja bem-vindo ao ProntoAí. Seu comércio agora faz parte da nossa rede.</p><Link href="/" className="primary">Conhecer o ProntoAí</Link></div><Styles/></main>;
+  if(status==='success')return <main className="page"><div className="shell success"><img src="/logo-prontoai.webp" alt="ProntoAí"/><div className="check">✓</div><h1>Solicitação enviada</h1><p>O envio foi iniciado. Se precisar confirmar o recebimento, fale com o suporte.</p><Link href="/" className="primary">Conhecer o ProntoAí</Link></div><Styles/></main>;
 
   return <main className="page"><div className="shell">
     <header className="top"><Link href="/"><img src="/logo-prontoai.webp" alt="ProntoAí"/></Link><span>Cadastro gratuito</span></header>
@@ -69,7 +70,7 @@ export default function CadastroComercio(){
       {form.fazEntregas==='nao'&&<div className="conditional"><Field label="Se surgir necessidade, teria interesse em solicitar entregas pelo ProntoAí? *"><div className="choices">{['Sim','Talvez','Não agora'].map(x=><button type="button" key={x} className={form.interesseFuturo===x?'active':''} onClick={()=>set('interesseFuturo',x)}>{x}</button>)}</div></Field></div>}
 
       <h2>3. Informações complementares</h2><div className="grid"><Field label="Instagram"><input value={form.instagram} onChange={e=>set('instagram',e.target.value)} placeholder="@seucomercio"/></Field><Field label="Endereço"><input value={form.endereco} onChange={e=>set('endereco',e.target.value)} placeholder="Opcional nesta etapa"/></Field><Field label="Quem indicou você?"><input value={form.indicacao} onChange={e=>set('indicacao',e.target.value)} placeholder="Nome, comércio ou profissional"/></Field></div><Field label="Observação"><textarea value={form.observacao} onChange={e=>set('observacao',e.target.value)} placeholder="Algo que gostaria de nos contar?"/></Field>
-      <label className="consent"><input type="checkbox" checked={form.aceite} onChange={e=>set('aceite',e.target.checked)}/>Li e concordo com os Termos de Uso e Política de Privacidade do ProntoAí. *</label><label className="consent"><input type="checkbox" checked={form.marketing} onChange={e=>set('marketing',e.target.checked)}/>Aceito receber informações e novidades do ProntoAí pelo WhatsApp.</label>
+      <label className="consent"><input type="checkbox" checked={form.aceite} onChange={e=>set('aceite',e.target.checked)}/><span>Li e concordo com os <a href="/legal/termos-gerais-de-uso" target="_blank" rel="noopener noreferrer">Termos de Uso</a> e estou ciente da <a href="/legal/politica-de-privacidade" target="_blank" rel="noopener noreferrer">Política de Privacidade</a>. *</span></label><label className="consent"><input type="checkbox" checked={form.marketing} onChange={e=>set('marketing',e.target.checked)}/>Aceito receber informações e novidades do ProntoAí pelo WhatsApp.</label>
       {erro&&<div className="error">{erro}</div>}<button className="submit" disabled={status==='sending'}>{status==='sending'?'Cadastrando...':'Concluir cadastro gratuito'}</button><p className="privacy">Seus dados serão usados somente para cadastro e comunicação do ProntoAí.</p>
     </form>
   </div><Styles/></main>;
